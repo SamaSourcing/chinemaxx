@@ -53,3 +53,30 @@ puis renseigner les identifiants dans `.env`. Les boutons n'apparaissent dans l'
 
 Sans passerelle SMS, le code est écrit dans les logs et renvoyé dans `devCode` hors production.
 En production, renseigner `SMS_WEBHOOK_URL` (Twilio, Vonage, Africa's Talking… via un petit relais HTTP).
+
+## Mise en production avec HTTPS
+
+```bash
+cd server
+cp .env.example .env
+# renseigner JWT_SECRET, ADMIN_EMAIL, ADMIN_PASSWORD, CORS_ORIGINS, SITE_ORIGIN
+echo "API_DOMAIN=api.votre-domaine.com" >> .env
+docker compose -f docker-compose.prod.yml up -d --build
+docker compose -f docker-compose.prod.yml exec api node src/seed.js
+```
+
+Caddy obtient et renouvelle le certificat automatiquement (port 80 et 443 ouverts requis).
+Sauvegarde quotidienne : `0 3 * * * /chemin/server/scripts/backup.sh`.
+
+Puis reconstruire le site avec `NEXT_PUBLIC_API_URL=https://api.votre-domaine.com`,
+ce qui active du même coup l'espace Sama et la journalisation des paniers.
+
+## Utilisation locale immédiate (sans serveur distant)
+
+```bash
+cd server && cp .env.example .env && npm install && npm run seed && npm start
+# autre terminal, à la racine du dépôt :
+NEXT_PUBLIC_API_URL=http://localhost:4000 npm run dev
+```
+
+L'espace `/admin/` est alors pleinement fonctionnel sur http://localhost:3000/admin/.
