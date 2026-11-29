@@ -6,6 +6,7 @@ import { getProductById } from "@/lib/catalogue";
 import { priceLines } from "@/lib/cart/cart";
 import { buildMessage, buildWhatsAppLink, formatUsd } from "@/lib/whatsapp/message";
 import { renderCartImage, shareCart } from "@/lib/share/cart-image";
+import { logCartSent } from "@/lib/api";
 import { useEffect, useMemo, useState } from "react";
 
 // Liste (panier), favoris et prévisualisation du message WhatsApp.
@@ -201,6 +202,7 @@ export function CartView() {
                 });
                 const how = await shareCart({ text: message, link: waLink, image: blob });
                 setSent(how === "shared" ? "image" : "lien");
+                void logCartSent({ lines: priced.lines, totalUsd: priced.totalUsd, message });
                 clear();
               } finally {
                 setBusy(false);

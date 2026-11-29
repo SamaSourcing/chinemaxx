@@ -8,6 +8,7 @@ export function ProductCard({ product }: { product: Product }) {
 
   return (
     <Link
+      data-product-id={product.id}
       href={`/produit/${product.id}/`}
       className="group flex h-full flex-col overflow-hidden rounded-[4px] border border-cm-line bg-white transition duration-200 hover:border-cm-ink/40 hover:shadow-[0_10px_24px_rgb(0_0_0/0.08)]"
     >

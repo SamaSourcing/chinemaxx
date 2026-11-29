@@ -76,7 +76,17 @@ export function SiteFooter() {
       <div className="border-t border-cm-line">
         <div className="container-cm flex flex-col gap-2 py-5 text-[12px] text-cm-ink-muted sm:flex-row sm:items-center sm:justify-between">
           <p>© {year} ChineMaxx — Tous droits réservés.</p>
-          <p>Prix indicatifs, confirmés par devis. Photos non contractuelles.</p>
+          <p>
+            Prix indicatifs, confirmés par devis. Photos non contractuelles.
+            {process.env.NEXT_PUBLIC_API_URL ? (
+              <>
+                {" "}
+                <Link href="/admin/" className="underline decoration-cm-line underline-offset-2 hover:text-cm-ink">
+                  Espace Sama
+                </Link>
+              </>
+            ) : null}
+          </p>
         </div>
       </div>
     </footer>

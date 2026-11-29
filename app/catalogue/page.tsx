@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CatalogueLive } from "@/components/catalogue-live";
 import { ProductCard } from "@/components/product-card";
 import { categoryLabel, categorySlug } from "@/lib/category-labels";
 import { getAllProducts, getCategories } from "@/lib/catalogue";
@@ -14,6 +15,7 @@ export default function CataloguePage() {
 
   return (
     <>
+      <CatalogueLive />
       <div className="border-b border-cm-line bg-[#f5f5f5]">
         <div className="container-cm py-10 md:py-12">
           <nav aria-label="Fil d'Ariane" className="text-[12px] text-cm-ink-muted">
