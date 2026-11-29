@@ -48,3 +48,8 @@ next-env.d.ts
 
 # Scans de catalogue (sources brutes, non déployées)
 /public/images/*.jpg
+
+# API (backend local)
+server/node_modules/
+server/data/
+server/.env
