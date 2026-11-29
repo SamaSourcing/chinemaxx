@@ -1,0 +1,1217 @@
+{
+  "catalogue": "deshang",
+  "label": "DESHANG Machinery",
+  "priceNote": "Prix [ESTIMATION] : moyenne indicative de 8 annonces en ligne de tracteurs 504 4x4 de 50 ch (1 600 à 10 000 USD). Ce ne sont pas les prix DESHANG. À remplacer par la grille officielle.",
+  "products": [
+    {
+      "id": "DZDS-504",
+      "name": "DZDS-504 tractor (4WD, open platform)",
+      "category": "Agricultural Machinery",
+      "subcategory": "Tractors",
+      "description": "Four-wheel-drive farm tractor, red body with 'MACHINERY DZDS-504' printed on the bodywork.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "DZDS-904",
+      "name": "DZDS-904 tractor (cab)",
+      "category": "Agricultural Machinery",
+      "subcategory": "Tractors",
+      "description": "Cab tractor shown on the catalogue cover.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "DZDS-1004",
+      "name": "DZDS-1004 tractor (cab, 4WD)",
+      "category": "Agricultural Machinery",
+      "subcategory": "Tractors",
+      "description": "Cab tractor with 4WD, shown in field use across several photos.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "tractor-series-p5",
+      "name": "DZDS diesel tractor range (cab and open platform)",
+      "category": "Agricultural Machinery",
+      "subcategory": "Tractors",
+      "description": "Range of diesel tractors, cab and open-platform versions, with a labelled drivetrain diagram and drive-line components.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "series-disc-plough-p6",
+      "name": "Series disc plough",
+      "category": "Agricultural Machinery",
+      "subcategory": "Tillage & planting implements",
+      "description": "Disc plough in three-, four- and five-disc configurations.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "heavy-duty-disc-plough-p6",
+      "name": "Heavy duty disc plough",
+      "category": "Agricultural Machinery",
+      "subcategory": "Tillage & planting implements",
+      "description": "Heavy disc plough for deeper tillage on hard soil.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "light-duty-disc-harrow-p6",
+      "name": "Light-duty disc harrow",
+      "category": "Agricultural Machinery",
+      "subcategory": "Tillage & planting implements",
+      "description": "Disc harrow for seedbed preparation, several gang sizes shown.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "share-and-reversible-plough-p6",
+      "name": "Share plough & hydraulic reversible plough",
+      "category": "Agricultural Machinery",
+      "subcategory": "Tillage & planting implements",
+      "description": "Share (mouldboard) ploughs and hydraulic reversible ploughs in several sizes.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "weeding-machine-p6",
+      "name": "Weeding machine",
+      "category": "Agricultural Machinery",
+      "subcategory": "Tillage & planting implements",
+      "description": "Inter-row weeding machine for tractor-mounted use.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "rotary-tiller-rotavator-p6",
+      "name": "Rotary tiller / rotavator",
+      "category": "Agricultural Machinery",
+      "subcategory": "Tillage & planting implements",
+      "description": "Tractor-mounted rotary tiller, several widths shown.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "tractor-trailer-p7",
+      "name": "Tractor trailer",
+      "category": "Agricultural Machinery",
+      "subcategory": "Transport & trailers",
+      "description": "Two-wheel tractor-drawn trailer with drop-side body, several colours and sizes.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "soil-ridger-p7",
+      "name": "Soil ridger",
+      "category": "Agricultural Machinery",
+      "subcategory": "Tillage & planting implements",
+      "description": "Three-point-linkage ridger for forming crop ridges.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "heavy-offset-disc-harrow-p7",
+      "name": "Heavy-duty offset disc harrow",
+      "category": "Agricultural Machinery",
+      "subcategory": "Tillage & planting implements",
+      "description": "Large offset disc harrow with hydraulic angle adjustment.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "series-potato-planter-p7",
+      "name": "Series potato planter",
+      "category": "Agricultural Machinery",
+      "subcategory": "Potato equipment",
+      "description": "Potato planter with seed hoppers and planting units, multi-row versions.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "potato-harvester-p7",
+      "name": "Potato harvester",
+      "category": "Agricultural Machinery",
+      "subcategory": "Potato equipment",
+      "description": "Potato digger/harvester with lifting share and conveyor.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "box-blade-p7",
+      "name": "Box blade / land leveller",
+      "category": "Agricultural Machinery",
+      "subcategory": "Tillage & planting implements",
+      "description": "Three-point box blade for grading and levelling.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "mower-p7",
+      "name": "Mower (rotary / sickle, tractor-mounted)",
+      "category": "Agricultural Machinery",
+      "subcategory": "Mowing & raking",
+      "description": "Tractor-mounted mower for grass and forage.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "hay-rake-p7",
+      "name": "Hay rake",
+      "category": "Agricultural Machinery",
+      "subcategory": "Mowing & raking",
+      "description": "Wheel-type hay rake for windrowing.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "walking-tractor-p8",
+      "name": "Walking tractor with rotary tiller (diesel)",
+      "category": "Agricultural Machinery",
+      "subcategory": "Walking tractors & power tillers",
+      "description": "Two-wheel walking tractor with rotary tiller and attachments.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "crawler-mini-tiller-p8",
+      "name": "Crawler mini tiller with blade",
+      "category": "Agricultural Machinery",
+      "subcategory": "Walking tractors & power tillers",
+      "description": "Track-drive mini tiller with front blade.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "mini-tractor-p9",
+      "name": "Mini tractor (4-wheel, open platform)",
+      "category": "Agricultural Machinery",
+      "subcategory": "Mini tractors",
+      "description": "Compact four-wheel mini tractor for small farms and orchards.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "implements-group-p9",
+      "name": "Walking-tractor implements (plough, ridger, planter, rotary tiller, trailer)",
+      "category": "Agricultural Machinery",
+      "subcategory": "Tillage & planting implements",
+      "description": "Range of attachments for two-wheel walking tractors.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "feed-pellet-mill-p10",
+      "name": "Feed pellet mill",
+      "category": "Agricultural Machinery",
+      "subcategory": "Feed processing",
+      "description": "Pelletizing machine that presses corn stalks, soybean meal, straw, grass and rice husks into feed pellets.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "grass-shredder-p10",
+      "name": "Integrated grass cutting, shredding and pulverizing machine",
+      "category": "Agricultural Machinery",
+      "subcategory": "Feed processing",
+      "description": "Cuts and shreds fresh or dry straw, grass, stalks and weeds into feed strips; can also crush grain.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "multi-grinder-p10",
+      "name": "Multi-functional grinding machine",
+      "category": "Agricultural Machinery",
+      "subcategory": "Feed processing",
+      "description": "Grinds grains, coarse cereals, spices, medicinal materials, feed, shells and fine ores.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "hay-cutter-p11",
+      "name": "Hay cutter",
+      "category": "Agricultural Machinery",
+      "subcategory": "Post-harvest processing",
+      "description": "Cuts crop straw and forage for livestock feed processing.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "rice-huller-p11",
+      "name": "Rice huller",
+      "category": "Agricultural Machinery",
+      "subcategory": "Post-harvest processing",
+      "description": "Removes husk from paddy grain through rubber-roller squeezing and friction.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "peanut-sheller-p11",
+      "name": "Peanut sheller",
+      "category": "Agricultural Machinery",
+      "subcategory": "Post-harvest processing",
+      "description": "Compact, lightweight machine that removes peanut shells using ribbed bars, grid bars, concave plates and a fan.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "corn-thresher-p11",
+      "name": "Corn thresher (corn sheller)",
+      "category": "Agricultural Machinery",
+      "subcategory": "Post-harvest processing",
+      "description": "Separates corn kernels from the cob by mechanical action; several sizes and drive options shown.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "screw-oil-press-p11",
+      "name": "Screw oil press",
+      "category": "Agricultural Machinery",
+      "subcategory": "Post-harvest processing",
+      "description": "Continuous screw-type oil press: feeds, extracts oil and forms cake in one pass.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "crawler-combine-harvester-p40",
+      "name": "Crawler combine harvester (small)",
+      "category": "Agricultural Machinery",
+      "subcategory": "Harvesting (misc.)",
+      "description": "Small tracked combine harvester for grain.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "wheel-loader-p12",
+      "name": "Wheel loader",
+      "category": "Construction Machinery",
+      "subcategory": "Loaders & excavators",
+      "description": "Four-wheel loader with front bucket, shown in several sizes.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "crawler-excavator-p12",
+      "name": "Crawler excavator (mini and full-size)",
+      "category": "Construction Machinery",
+      "subcategory": "Loaders & excavators",
+      "description": "Tracked excavators in several sizes, shown on page 12 and 13.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "backhoe-loader-p12",
+      "name": "Backhoe loader",
+      "category": "Construction Machinery",
+      "subcategory": "Loaders & excavators",
+      "description": "Loader with front bucket and rear excavator arm.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "forklift-p12",
+      "name": "Forklift truck",
+      "category": "Construction Machinery",
+      "subcategory": "Handling & compaction",
+      "description": "Counterweight forklift in several tonnage classes; diesel and electric variants appear on page 13.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "road-roller-p12",
+      "name": "Road roller (single drum)",
+      "category": "Construction Machinery",
+      "subcategory": "Handling & compaction",
+      "description": "Ride-on single-drum roller for soil and asphalt compaction.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "vibratory-roller-p13",
+      "name": "Walk-behind vibratory double-drum roller",
+      "category": "Construction Machinery",
+      "subcategory": "Handling & compaction",
+      "description": "Small double-drum vibratory roller with operator walking behind.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "telehandler-p13",
+      "name": "Telescopic handler",
+      "category": "Construction Machinery",
+      "subcategory": "Handling & compaction",
+      "description": "Telescopic boom forklift with extending arm and forks.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "small-mobile-brick-machine",
+      "name": "Small mobile brick machine",
+      "category": "Brick Machine Series",
+      "subcategory": "Block making machines",
+      "description": "Compact mobile block machine on wheels.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "diesel-moving-brick-machine-A",
+      "name": "Diesel moving brick machine (A)",
+      "category": "Brick Machine Series",
+      "subcategory": "Block making machines",
+      "description": "Diesel-powered mobile block machine, higher-output version.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "diesel-moving-brick-machine-B",
+      "name": "Diesel moving brick machine (B)",
+      "category": "Brick Machine Series",
+      "subcategory": "Block making machines",
+      "description": "Diesel-powered mobile block machine, larger frame version.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "4-35A",
+      "name": "4-35A Block molding machine",
+      "category": "Brick Machine Series",
+      "subcategory": "Block making machines",
+      "description": "Stationary block molding machine with 850×550×30 mm pallet.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "4-30B",
+      "name": "4-30B Block molding machine with hopper",
+      "category": "Brick Machine Series",
+      "subcategory": "Block making machines",
+      "description": "Block molding machine with integrated hopper and 850×550×30 mm pallet.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "diesel-clay-brick-machine",
+      "name": "Diesel clay brick making machine",
+      "category": "Brick Machine Series",
+      "subcategory": "Block making machines",
+      "description": "Diesel-driven clay brick machine on a compact frame.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "4-26C",
+      "name": "4-26C Brick making machine",
+      "category": "Brick Machine Series",
+      "subcategory": "Block making machines",
+      "description": "Block machine with conveyor feed, 850×620×30 mm pallet.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "4-25B",
+      "name": "4-25B Automatic block making machine",
+      "category": "Brick Machine Series",
+      "subcategory": "Block making machines",
+      "description": "Automatic block machine with 950×550×25 mm pallet.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "3-15B",
+      "name": "3-15B Automatic block making machine",
+      "category": "Brick Machine Series",
+      "subcategory": "Block making machines",
+      "description": "Automatic block machine with 680×535×30 mm pallet.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "10-15",
+      "name": "10-15 Automatic hydraulic block making machine",
+      "category": "Brick Machine Series",
+      "subcategory": "Block making machines",
+      "description": "Fully automatic hydraulic block machine with 1,100×900×30 mm pallet.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "automatic-whole-board-machine",
+      "name": "Automatic whole board machine",
+      "category": "Brick Machine Series",
+      "subcategory": "Brick machine accessories",
+      "description": "Automatic handling machine for whole board/pallet.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "automatic-plastic-strapping-machine",
+      "name": "Automatic plastic strapping machine",
+      "category": "Brick Machine Series",
+      "subcategory": "Brick machine accessories",
+      "description": "Automatic strapping of finished block packs.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "pl-800-batching-machine",
+      "name": "Double warehouse batching machine (PL 800)",
+      "category": "Brick Machine Series",
+      "subcategory": "Brick machine accessories",
+      "description": "Two-bin aggregate batching unit for the block line, model PL 800 shown on page.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "film-wrapping-machine",
+      "name": "Film wrapping machine",
+      "category": "Brick Machine Series",
+      "subcategory": "Brick machine accessories",
+      "description": "Wraps finished block packs in plastic film.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "manual-clay-brick-machine",
+      "name": "Manual clay brick making machine",
+      "category": "Brick Machine Series",
+      "subcategory": "Brick machine accessories",
+      "description": "Hand-operated clay brick press.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "color-fabric-vibrating-screen",
+      "name": "Color fabric vibrating screen",
+      "category": "Brick Machine Series",
+      "subcategory": "Brick machine accessories",
+      "description": "Vibrating screen for sieving aggregates and colour materials.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "4-45",
+      "name": "4-45 Large mobile brick machine",
+      "category": "Brick Machine Series",
+      "subcategory": "Block making machines",
+      "description": "Large mobile block machine on wheels.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "double-shaft-mixer",
+      "name": "Double shaft mixer",
+      "category": "Brick Machine Series",
+      "subcategory": "Brick machine accessories",
+      "description": "Twin-shaft mixer for concrete and mortar.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "howo-dump-truck",
+      "name": "HOWO dump truck (tipper)",
+      "category": "Trucks & Accessories",
+      "subcategory": "HOWO trucks",
+      "description": "Heavy-duty tipper truck; HOWO branding.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "howo-truck-crane",
+      "name": "HOWO truck with loader crane",
+      "category": "Trucks & Accessories",
+      "subcategory": "HOWO trucks",
+      "description": "Cargo truck fitted with a hydraulic knuckle-boom crane.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "howo-cargo-truck",
+      "name": "HOWO cargo / flatbed truck",
+      "category": "Trucks & Accessories",
+      "subcategory": "HOWO trucks",
+      "description": "Long-bed cargo truck with stake sides.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "howo-tanker-truck",
+      "name": "HOWO tanker truck",
+      "category": "Trucks & Accessories",
+      "subcategory": "HOWO trucks",
+      "description": "Tanker body on HOWO chassis (fuel or water).",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "howo-mixer-truck",
+      "name": "HOWO concrete mixer truck",
+      "category": "Trucks & Accessories",
+      "subcategory": "HOWO trucks",
+      "description": "Rotating-drum concrete mixer on HOWO chassis.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "howo-vacuum-truck",
+      "name": "HOWO sewage / vacuum truck",
+      "category": "Trucks & Accessories",
+      "subcategory": "HOWO trucks",
+      "description": "Vacuum tank truck for sewage and liquid waste.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "shacman-dump-truck-p21",
+      "name": "SHACMAN dump truck (tipper)",
+      "category": "Trucks & Accessories",
+      "subcategory": "Trucks",
+      "description": "Heavy tipper truck, SHACMAN branding visible on the cab.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "light-cargo-truck-p21",
+      "name": "Light cargo truck (flatbed, 4x2)",
+      "category": "Trucks & Accessories",
+      "subcategory": "Trucks",
+      "description": "Light-duty cargo truck with flatbed body; several lengths shown.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "tractor-head-p21",
+      "name": "Tractor head (prime mover)",
+      "category": "Trucks & Accessories",
+      "subcategory": "Trucks",
+      "description": "Truck tractor unit for semi-trailer towing.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "box-van-truck-p21",
+      "name": "Box van truck",
+      "category": "Trucks & Accessories",
+      "subcategory": "Trucks",
+      "description": "Enclosed box-body truck.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "truck-mounted-concrete-pump-p21",
+      "name": "Truck-mounted concrete pump",
+      "category": "Trucks & Accessories",
+      "subcategory": "Trucks",
+      "description": "Concrete boom pump mounted on a truck chassis.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "passenger-coach-p21",
+      "name": "Passenger coach / bus",
+      "category": "Trucks & Accessories",
+      "subcategory": "Buses & coaches",
+      "description": "Passenger coach and bus models shown.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "flatbed-semi-trailer-p22",
+      "name": "Flatbed semi-trailer (3-axle, 40 ft)",
+      "category": "Trucks & Accessories",
+      "subcategory": "Trailers & semi-trailers",
+      "description": "Flatbed trailer with tri-axle bogie.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "dump-semi-trailer-p22",
+      "name": "Dump semi-trailer (tipper)",
+      "category": "Trucks & Accessories",
+      "subcategory": "Trailers & semi-trailers",
+      "description": "Tipping semi-trailer with side-tip body.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "stake-side-semi-trailer-p22",
+      "name": "Stake / side-wall semi-trailer",
+      "category": "Trucks & Accessories",
+      "subcategory": "Trailers & semi-trailers",
+      "description": "Stake-side and fence-side semi-trailers.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "truck-axles-suspension-p22",
+      "name": "Truck axles, leaf springs and suspension parts",
+      "category": "Trucks & Accessories",
+      "subcategory": "Chassis, axles & spare parts",
+      "description": "Drive and trailing axles with leaf-spring suspension.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "truck-engines-p22",
+      "name": "Diesel truck engines",
+      "category": "Trucks & Accessories",
+      "subcategory": "Chassis, axles & spare parts",
+      "description": "Heavy-duty diesel engine assemblies shown in the factory.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "truck-spare-parts-p22",
+      "name": "Truck spare parts assortment",
+      "category": "Trucks & Accessories",
+      "subcategory": "Chassis, axles & spare parts",
+      "description": "Clutch plates, filters, joints, rods and other spare parts.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "dovroad-prozax-sport",
+      "name": "DOVROAD PROZAX SPORT tyre range",
+      "category": "Trucks & Accessories",
+      "subcategory": "Tyres (DOVROAD)",
+      "description": "Tyre range printed under a 'heavy-duty truck tyres' heading; the size table lists 18-20 inch passenger-type ZR sizes.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "dovroad-df122",
+      "name": "DOVROAD DF122 truck tyre (direction pattern)",
+      "category": "Trucks & Accessories",
+      "subcategory": "Tyres (DOVROAD)",
+      "description": "Direction-pattern truck tyre for medium and long-distance highway use: straight-line and wave tread, low rolling resistance, low noise.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "dovroad-df112",
+      "name": "DOVROAD DF112 truck tyre (direction pattern)",
+      "category": "Trucks & Accessories",
+      "subcategory": "Tyres (DOVROAD)",
+      "description": "Direction-pattern truck tyre for highway use, same tread family as DF122.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "dovroad-da262",
+      "name": "DOVROAD DA262 truck tyre (mix pattern)",
+      "category": "Trucks & Accessories",
+      "subcategory": "Tyres (DOVROAD)",
+      "description": "Mix-pattern truck tyre for all axle positions; traction, braking and wet grip; good heat dissipation.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "dovroad-dd622",
+      "name": "DOVROAD DD622 truck tyre (rear pattern)",
+      "category": "Trucks & Accessories",
+      "subcategory": "Tyres (DOVROAD)",
+      "description": "Rear-axle tyre for short/middle distance on mixed pavement and secondary roads; wide driving surface and wear life.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "dovroad-dd652",
+      "name": "DOVROAD DD652 truck tyre (drive-axle block pattern)",
+      "category": "Trucks & Accessories",
+      "subcategory": "Tyres (DOVROAD)",
+      "description": "Drive-axle tyre for fixed-load vehicles on long-distance, high-speed good roads; deep grooves and block pattern.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "dovroad-dd662",
+      "name": "DOVROAD DD662 truck tyre (rear mixed pattern)",
+      "category": "Trucks & Accessories",
+      "subcategory": "Tyres (DOVROAD)",
+      "description": "Rear-axle tyre for short/middle distance on mixed pavement; large longitudinal grooves, longer wear life, tear resistance.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "dovroad-dd932-dd692-dd612-da222",
+      "name": "DOVROAD DA222, DD932, DD692, DD612 (other patterns)",
+      "category": "Trucks & Accessories",
+      "subcategory": "Tyres (DOVROAD)",
+      "description": "Additional DOVROAD tyre patterns: mix (DA222), mining (DD932), and rear patterns (DD692, DD612).",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "self-propelled-scissor-lift-p28",
+      "name": "Self-propelled mobile lifting platform (scissor lift)",
+      "category": "Elevator / Lifting Series",
+      "subcategory": "Mobile lifting platforms",
+      "description": "Self-propelled electric scissor lift with guard-railed work platform.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "hand-push-scissor-lift-p29",
+      "name": "Hand push mobile lifting platform (scissor lift)",
+      "category": "Elevator / Lifting Series",
+      "subcategory": "Mobile lifting platforms",
+      "description": "Manually pushed scissor lift on four wheels.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "vehicle-mounted-lift-p29",
+      "name": "Vehicle-mounted mobile lifting platform",
+      "category": "Elevator / Lifting Series",
+      "subcategory": "Mobile lifting platforms",
+      "description": "Scissor platform mounted on an electric three-wheel chassis.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "plug-in-electric-lifting-scaffold-p28",
+      "name": "Plug-in electric lifting scaffold",
+      "category": "Elevator / Lifting Series",
+      "subcategory": "Scaffolds & suspended platforms",
+      "description": "Mast-type electric lifting scaffold on castor base with outriggers.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "goods-lift-hydraulic-p28",
+      "name": "Goods lift (vertical cargo platform)",
+      "category": "Elevator / Lifting Series",
+      "subcategory": "Goods & material lifts",
+      "description": "Vertical goods lift with guard-railed cage, shown in several heights; hydraulic and electric versions.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "suspended-cradle-p28",
+      "name": "Suspended working platform (cradle)",
+      "category": "Elevator / Lifting Series",
+      "subcategory": "Scaffolds & suspended platforms",
+      "description": "Suspended steel work platform with hoist, used for facade and building work.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "manual-pallet-stacker-p36",
+      "name": "Manual pallet stacker",
+      "category": "Elevator / Lifting Series",
+      "subcategory": "Forklifts & stackers",
+      "description": "Hand-operated stacker with fork lift mast.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "electric-stacker-p36",
+      "name": "Electric stacker (walkie)",
+      "category": "Elevator / Lifting Series",
+      "subcategory": "Forklifts & stackers",
+      "description": "Electric walk-behind stacker with forks and tiller.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "electric-pallet-truck-p36",
+      "name": "Electric pallet truck",
+      "category": "Elevator / Lifting Series",
+      "subcategory": "Forklifts & stackers",
+      "description": "Electric pallet jack with lift.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "scissor-lift-table-p36",
+      "name": "Scissor lift table",
+      "category": "Elevator / Lifting Series",
+      "subcategory": "Forklifts & stackers",
+      "description": "Mobile scissor lift table on castors.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "auto-rickshaw-dudu-p32",
+      "name": "Auto rickshaw (DuDu car), 200cc",
+      "category": "Motorcycles & Tricycles",
+      "subcategory": "Motor tricycles",
+      "description": "Three-wheel passenger rickshaw with 200cc water-cooled engine and hydraulic shock absorbers for poor roads.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "cargo-tricycle-p32",
+      "name": "Cargo tricycle (flatbed)",
+      "category": "Motorcycles & Tricycles",
+      "subcategory": "Motor tricycles",
+      "description": "Three-wheel cargo tricycle with stake-side flatbed body.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "dump-tricycle-p32",
+      "name": "Dump tricycle (tipper)",
+      "category": "Motorcycles & Tricycles",
+      "subcategory": "Motor tricycles",
+      "description": "Three-wheel tipper tricycle with hydraulic tipping body.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "motor-tricycle-range-p33",
+      "name": "Motor tricycle range (cargo, dump, cab)",
+      "category": "Motorcycles & Tricycles",
+      "subcategory": "Motor tricycles",
+      "description": "Gallery of cargo, dump, cab and passenger tricycles in several colours.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "commuter-motorcycle-range-p34",
+      "name": "Commuter motorcycle range",
+      "category": "Motorcycles & Tricycles",
+      "subcategory": "Motorcycles",
+      "description": "Six commuter motorcycles shown, including step-through and basket models.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "electric-cargo-tricycle-p34",
+      "name": "Electric cargo tricycle",
+      "category": "Motorcycles & Tricycles",
+      "subcategory": "Electric vehicles",
+      "description": "Electric three-wheel cargo vehicle with flatbed or tipper body.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "electric-scooter-range-p34",
+      "name": "Electric scooter and e-motorcycle range",
+      "category": "Motorcycles & Tricycles",
+      "subcategory": "Electric vehicles",
+      "description": "Several electric scooters and e-motorcycles shown with carry basket or cargo seat.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "diesel-generator-silent-p35",
+      "name": "Diesel generator (silent canopy)",
+      "category": "Generators & Transformers",
+      "subcategory": "Generators & pumps",
+      "description": "Soundproof canopy diesel generator with control panel and sockets; DZDS-branded.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "diesel-generator-open-frame-p35",
+      "name": "Diesel generator (open frame, portable)",
+      "category": "Generators & Transformers",
+      "subcategory": "Generators & pumps",
+      "description": "Open-frame portable diesel generator on wheels.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "gasoline-generator-p35",
+      "name": "Gasoline generator",
+      "category": "Generators & Transformers",
+      "subcategory": "Generators & pumps",
+      "description": "Petrol generator set with sockets and control panel.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "diesel-water-pump-p35",
+      "name": "Diesel water pump",
+      "category": "Generators & Transformers",
+      "subcategory": "Generators & pumps",
+      "description": "Diesel engine water pump on frame, several outlet sizes shown.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "oil-immersed-transformer-100kva-p39",
+      "name": "100 kVA all-aluminium oil-immersed transformer",
+      "category": "Generators & Transformers",
+      "subcategory": "Transformers",
+      "description": "Oil-immersed distribution transformer with all-aluminium windings, corrugated cooling tank, bushings and drain valve.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "pad-mounted-substation-p39",
+      "name": "Pad-mounted (box-type) substation",
+      "category": "Generators & Transformers",
+      "subcategory": "Transformers",
+      "description": "Enclosed box-type substation housing transformer and switchgear.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "transformer-accessories-p39",
+      "name": "Transformer accessories (bushings, insulators, valves, relays)",
+      "category": "Generators & Transformers",
+      "subcategory": "Transformers",
+      "description": "Range of transformer bushings, insulators, gas relays, thermometers, valves and casings.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "water-well-drilling-rig-trailer-p30",
+      "name": "Water-well drilling rig (trailer / skid mounted)",
+      "category": "Other Products",
+      "subcategory": "Drilling rigs",
+      "description": "Trailer- or skid-mounted rotary drilling rig with engine drive.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "crawler-drilling-rig-p30",
+      "name": "Crawler drilling rig",
+      "category": "Other Products",
+      "subcategory": "Drilling rigs",
+      "description": "Track-mounted drilling rig for rough terrain.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "truck-mounted-drilling-rig-p30",
+      "name": "Truck-mounted drilling rig (HOWO chassis)",
+      "category": "Other Products",
+      "subcategory": "Drilling rigs",
+      "description": "Large drilling rig mounted on a HOWO truck chassis.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "jaw-crusher-p31",
+      "name": "Jaw crusher",
+      "category": "Other Products",
+      "subcategory": "Crushing machines",
+      "description": "Jaw-type stone crusher shown in several sizes, on fixed frame or trolley.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "hammer-crusher-p31",
+      "name": "Hammer crusher",
+      "category": "Other Products",
+      "subcategory": "Crushing machines",
+      "description": "Hammer mill crusher for fine crushing of stone and other materials.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "mobile-crushing-plant-p31",
+      "name": "Mobile crushing plant (wheeled)",
+      "category": "Other Products",
+      "subcategory": "Crushing machines",
+      "description": "Wheeled mobile crushing unit with diesel engine and feed hopper.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "water-sachet-packing-machine-p37",
+      "name": "Liquid sachet / bag packing machine",
+      "category": "Other Products",
+      "subcategory": "Water treatment & packaging",
+      "description": "Vertical form-fill-seal machine for water sachets and bags.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "ro-water-treatment-p37",
+      "name": "Industrial reverse osmosis (RO) water treatment system",
+      "category": "Other Products",
+      "subcategory": "Water treatment & packaging",
+      "description": "Skid-mounted RO system with stainless-steel frame, membranes and softening tank, in several sizes.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "portable-diesel-concrete-mixer-p38",
+      "name": "Portable diesel concrete mixer (drum)",
+      "category": "Other Products",
+      "subcategory": "Concrete mixing & pumping",
+      "description": "Trailer- or stand-mounted drum concrete mixer with diesel drive, in several sizes.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "mixer-pump-trailer-p38",
+      "name": "Concrete mixer-pump (trailer pump)",
+      "category": "Other Products",
+      "subcategory": "Concrete mixing & pumping",
+      "description": "Drum mixer combined with a trailer-mounted concrete pump; one model code partially visible on the trailer.",
+      "priority": true,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "mixer-truck-p38",
+      "name": "Concrete mixer truck (truck-mounted drum)",
+      "category": "Other Products",
+      "subcategory": "Concrete mixing & pumping",
+      "description": "Truck-mounted drum mixer on a three-wheel or truck chassis.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "crawler-bulldozer-p40",
+      "name": "Crawler bulldozer",
+      "category": "Other Products",
+      "subcategory": "Misc. machinery (gallery)",
+      "description": "Tracked bulldozer with front blade.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "wheeled-excavator-p40",
+      "name": "Wheeled excavator",
+      "category": "Other Products",
+      "subcategory": "Misc. machinery (gallery)",
+      "description": "Wheel-mounted excavator.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "concrete-batching-plant-p40",
+      "name": "Concrete batching plant (silos)",
+      "category": "Other Products",
+      "subcategory": "Misc. machinery (gallery)",
+      "description": "Batching plant with cement silos and mixer.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    },
+    {
+      "id": "power-trowel-p40",
+      "name": "Power trowel (concrete finishing)",
+      "category": "Other Products",
+      "subcategory": "Misc. machinery (gallery)",
+      "description": "Walk-behind power trowel for floor finishing.",
+      "priority": false,
+      "priceUsd": 4500,
+      "priceIsEstimate": true
+    }
+  ]
+}

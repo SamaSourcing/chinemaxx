@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/* Design tokens — source : produit/DESIGN-SYSTEM.md */
+@theme {
+  --color-cm-accent: #c8102e; /* [HYPOTHÈSE] à mesurer sur le logo */
+  --color-cm-accent-hover: #a50d26;
+  --color-cm-ink: #181818;
+  --color-cm-ink-muted: #5c5c5c;
+  --color-cm-paper: #faf7f2;
+  --color-cm-surface: #ffffff;
+  --color-cm-line: #e6e1d8;
+  --color-cm-success: #1f7a4d;
+  --color-cm-danger: #b42318;
+
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --radius-card: 16px;
+  --radius-button: 12px;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.06);
+  --shadow-card-hover: 0 8px 24px rgb(0 0 0 / 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --cm-dark-paper: #121212;
+  }
+}
+
+html {
+  color: var(--color-cm-ink);
+  background: var(--color-cm-paper);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-cm-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
