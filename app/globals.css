@@ -1,48 +1,179 @@
 @import "tailwindcss";
 
-/* Design tokens — source : produit/DESIGN-SYSTEM.md */
+/* Design system — structure industrielle B2B (réf. guihongsheng.com),
+   couleurs issues du logo ChineMaxx. */
 @theme {
-  --color-cm-accent: #c8102e; /* [HYPOTHÈSE] à mesurer sur le logo */
-  --color-cm-accent-hover: #a50d26;
-  --color-cm-ink: #181818;
-  --color-cm-ink-muted: #5c5c5c;
-  --color-cm-paper: #faf7f2;
+  --color-cm-accent: #c4151c;
+  --color-cm-accent-hover: #a91118;
+  --color-cm-accent-dark: #8f0e15;
+  --color-cm-link: #c4151c;
+  --color-cm-ink: #191919;
+  --color-cm-ink-muted: #4c5154;
+  --color-cm-paper: #ffffff;
   --color-cm-surface: #ffffff;
-  --color-cm-line: #e6e1d8;
+  --color-cm-panel: #f2f2f2;
+  --color-cm-line: #e3e3e3;
+  --color-cm-dark: #191919;
   --color-cm-success: #1f7a4d;
   --color-cm-danger: #b42318;
 
-  --font-display: "Playfair Display", serif;
-  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: Arimo, "Helvetica Neue", Arial, Helvetica, sans-serif;
+  --font-sans: Inter, "Helvetica Neue", Arial, sans-serif;
 
-  --radius-card: 16px;
-  --radius-button: 12px;
-  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.06);
-  --shadow-card-hover: 0 8px 24px rgb(0 0 0 / 0.08);
+  --radius-card: 4px;
+  --radius-button: 3px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --cm-dark-paper: #121212;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background: var(--color-cm-paper);
   }
-}
 
-html {
-  color: var(--color-cm-ink);
-  background: var(--color-cm-paper);
-  font-family: var(--font-sans);
-}
+  body {
+    background: var(--color-cm-paper);
+    color: var(--color-cm-ink-muted);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
 
-:focus-visible {
-  outline: 2px solid var(--color-cm-accent);
-  outline-offset: 2px;
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: var(--color-cm-ink);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  ::selection {
+    background: var(--color-cm-accent);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-cm-accent);
+    outline-offset: 2px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
+  *, *::before, *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
+}
+
+@layer utilities {
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer components {
+  /* Bannière : diaporama d'ambiance ----------------------------------- */
+  .hero-slide {
+    opacity: 0;
+    transform: scale(1);
+    transition: opacity 1.2s ease, transform 9s linear;
+    will-change: opacity, transform;
+  }
+  .hero-slide[data-active="true"] {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+
+  /* Base layout ------------------------------------------------------- */
+  .container-cm {
+    width: 100%;
+    max-width: 1400px;
+    margin-inline: auto;
+    padding-inline: 20px;
+  }
+
+  @media (min-width: 1024px) {
+    .container-cm { padding-inline: 25px; }
+  }
+
+  /* Boutons ----------------------------------------------------------- */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0 1.25rem;
+    border: 1px solid transparent;
+    border-radius: var(--radius-button);
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  }
+
+  .btn-primary {
+    background: var(--color-cm-accent);
+    border-color: var(--color-cm-accent);
+    color: #fff;
+  }
+  .btn-primary:hover { background: var(--color-cm-accent-hover); border-color: var(--color-cm-accent-hover); }
+
+  .btn-outline {
+    background: #fff;
+    border-color: #cfd2d3;
+    color: var(--color-cm-ink);
+  }
+  .btn-outline:hover { border-color: var(--color-cm-ink); }
+
+  .btn-dark {
+    background: var(--color-cm-dark);
+    border-color: var(--color-cm-dark);
+    color: #fff;
+  }
+  .btn-dark:hover { background: #33383c; border-color: #33383c; }
+
+  .btn-wa {
+    background: #25d366;
+    border-color: #25d366;
+    color: #04331a;
+  }
+  .btn-wa:hover { background: #1fb457; border-color: #1fb457; }
+
+  .btn-sm { min-height: 38px; padding: 0 0.9rem; font-size: 0.8125rem; }
+
+  /* Bouton secondaire sur fond sombre */
+  .btn-on-dark {
+    background: transparent;
+    border-color: rgba(255, 255, 255, 0.45);
+    color: #fff;
+  }
+  .btn-on-dark:hover { background: rgba(255, 255, 255, 0.1); border-color: #fff; }
+
+  /* Libellés ---------------------------------------------------------- */
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--color-cm-link);
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+
+  @media (min-width: 768px) {
+    .section-title { font-size: 2rem; }
+  }
+
+  /* Le logo complet a un fond blanc : on le fond dans les aplats clairs. */
+  .logo-blend { mix-blend-mode: multiply; }
 }

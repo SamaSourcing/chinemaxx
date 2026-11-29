@@ -1,5 +1,6 @@
 "use client";
 
+import { asset } from "@/lib/asset";
 import Link from "next/link";
 import { useCart } from "@/lib/cart/store";
 import { getProductById } from "@/lib/catalogue";
@@ -7,13 +8,11 @@ import { priceLines } from "@/lib/cart/cart";
 import { buildMessage, buildWhatsAppLink, formatUsd } from "@/lib/whatsapp/message";
 import { useEffect, useMemo, useState } from "react";
 
-// Liste (panier), wishlist et prévisualisation du message WhatsApp.
+// Liste (panier), favoris et prévisualisation du message WhatsApp.
 export function CartView() {
   const { cart, setQty, remove, toggleWish, moveWishToCart } = useCart();
   const [showPreview, setShowPreview] = useState(false);
 
-  // L'origine n'est connue que dans le navigateur : on la lit à l'intérieur du composant,
-  // pas au chargement du module (où window n'existe pas pendant le prérendu statique).
   const [origin, setOrigin] = useState("");
   useEffect(() => setOrigin(window.location.origin), []);
 
@@ -28,7 +27,7 @@ export function CartView() {
   const estimatedPrices = priced.lines.some((l) => getProductById(l.productId)?.priceIsEstimate);
   const message = useMemo(
     () =>
-      buildMessage(priced.lines, priced.totalUsd, (id) => `${origin}/images/${id}.webp`, {
+      buildMessage(priced.lines, priced.totalUsd, (id) => `${origin}${asset("/images/products/" + id + ".jpg")}`, {
         estimatedPrices,
       }),
     [priced, origin, estimatedPrices],
@@ -40,139 +39,166 @@ export function CartView() {
     .filter((p): p is NonNullable<typeof p> => !!p);
 
   return (
-    <div className="mx-auto grid max-w-6xl gap-8 px-4 py-8 lg:grid-cols-[1fr_360px]">
-      <section aria-labelledby="titre-liste" className="flex flex-col gap-4">
-        <h1 id="titre-liste" className="font-display text-3xl font-bold">
-          Ma liste
-        </h1>
-
-        {priced.lines.length === 0 ? (
-          <div className="rounded-2xl border border-dashed border-cm-line bg-cm-surface p-8 text-center">
-            <p className="font-medium">Votre liste est vide.</p>
-            <p className="mt-1 text-sm text-cm-ink-muted">Ajoutez des produits depuis le catalogue.</p>
-            <Link
-              href="/catalogue/"
-              className="mt-4 inline-flex min-h-11 items-center rounded-xl bg-cm-accent px-5 font-semibold text-white"
-            >
-              Voir le catalogue
-            </Link>
-          </div>
-        ) : (
-          <ul className="flex flex-col divide-y divide-cm-line rounded-2xl border border-cm-line bg-cm-surface">
-            {priced.lines.map((line) => (
-              <li key={line.productId} className="flex flex-col gap-3 p-4 sm:flex-row sm:items-center">
-                <div className="flex-1">
-                  <p className="font-semibold">{line.name}</p>
-                  <p className="text-sm text-cm-ink-muted">
-                    {formatUsd(line.unitPriceUsd)} / unité · sous-total {formatUsd(line.subtotalUsd)}
-                  </p>
-                </div>
-                <div className="flex items-center gap-2">
-                  <button
-                    type="button"
-                    aria-label={`Diminuer la quantité de ${line.name}`}
-                    onClick={() => setQty(line.productId, line.quantity - 1)}
-                    className="size-11 rounded-lg border border-cm-line"
-                  >
-                    −
-                  </button>
-                  <span className="w-10 text-center font-semibold tabular-nums" aria-live="polite">
-                    {line.quantity}
-                  </span>
-                  <button
-                    type="button"
-                    aria-label={`Augmenter la quantité de ${line.name}`}
-                    onClick={() => setQty(line.productId, line.quantity + 1)}
-                    className="size-11 rounded-lg border border-cm-line"
-                  >
-                    +
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => remove(line.productId)}
-                    className="ml-2 min-h-11 px-2 text-sm text-cm-danger underline"
-                  >
-                    Retirer
-                  </button>
-                </div>
-              </li>
-            ))}
-          </ul>
-        )}
-
-        {wishProducts.length > 0 && (
-          <section aria-labelledby="titre-favoris" className="mt-6 flex flex-col gap-3">
-            <h2 id="titre-favoris" className="text-lg font-semibold">
-              Favoris
-            </h2>
-            <ul className="flex flex-col divide-y divide-cm-line rounded-2xl border border-cm-line bg-cm-surface">
-              {wishProducts.map((p) => (
-                <li key={p.id} className="flex items-center gap-3 p-4">
-                  <span className="flex-1 font-medium">{p.name}</span>
-                  <button
-                    type="button"
-                    onClick={() => moveWishToCart(p.id)}
-                    className="min-h-11 rounded-lg px-3 text-sm font-medium text-cm-accent"
-                  >
-                    Ajouter à ma liste
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => toggleWish(p.id)}
-                    className="min-h-11 px-2 text-sm text-cm-ink-muted underline"
-                  >
-                    Retirer
-                  </button>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-      </section>
-
-      <aside aria-labelledby="titre-envoi" className="flex h-fit flex-col gap-4 rounded-2xl border border-cm-line bg-cm-surface p-5 lg:sticky lg:top-24">
-        <h2 id="titre-envoi" className="text-lg font-semibold">
-          Envoyer à notre équipe
-        </h2>
-        <div className="flex items-baseline justify-between">
-          <span className="text-cm-ink-muted">Total général</span>
-          <span className="font-display text-2xl font-bold tabular-nums">{formatUsd(priced.totalUsd)}</span>
+    <>
+      <div className="border-b border-cm-line bg-[#f5f5f5]">
+        <div className="container-cm py-10 md:py-12">
+          <nav aria-label="Fil d'Ariane" className="text-[12px] text-cm-ink-muted">
+            <Link href="/" className="hover:text-cm-accent">Accueil</Link>
+            <span className="mx-2 text-cm-line">/</span>
+            <span className="text-cm-ink">Ma liste</span>
+          </nav>
+          <h1 className="mt-3 text-3xl md:text-[40px]">Ma liste</h1>
+          <p className="mt-3 max-w-2xl text-[14px] text-cm-ink-muted">
+            Ajoutez vos références, ajustez les quantités, puis envoyez la liste à notre équipe sur WhatsApp.
+            Aucun paiement en ligne.
+          </p>
         </div>
-        {estimatedPrices && (
-          <p className="text-xs text-cm-ink-muted">Prix estimés : notre équipe confirme le tarif final.</p>
-        )}
+      </div>
 
-        <button
-          type="button"
-          onClick={() => setShowPreview((v) => !v)}
-          aria-expanded={showPreview}
-          disabled={priced.lines.length === 0}
-          className="min-h-11 rounded-xl border border-cm-line px-4 font-medium disabled:opacity-50"
+      <div className="container-cm grid gap-8 py-10 lg:grid-cols-[1fr_360px] lg:py-14">
+        <section aria-labelledby="titre-liste" className="flex flex-col gap-4">
+          {priced.lines.length === 0 ? (
+            <div className="border border-dashed border-cm-line bg-white p-10 text-center">
+              <p className="text-[16px] font-bold text-cm-ink">Votre liste est vide.</p>
+              <p className="mt-1 text-[13px] text-cm-ink-muted">Ajoutez des produits depuis le catalogue.</p>
+              <Link href="/catalogue/" className="btn btn-primary mt-5">
+                Voir le catalogue
+              </Link>
+            </div>
+          ) : (
+            <ul className="divide-y divide-cm-line border border-cm-line bg-white">
+              {priced.lines.map((line) => {
+                const product = getProductById(line.productId);
+                return (
+                  <li key={line.productId} className="flex flex-col gap-3 p-4 sm:flex-row sm:items-center">
+                    <div className="flex flex-1 items-center gap-4">
+                      <div className="size-16 shrink-0 overflow-hidden border border-cm-line bg-cm-panel">
+                        {product?.images[0] ? (
+                          <img src={product.images[0]} alt="" className="size-full object-cover" loading="lazy" />
+                        ) : null}
+                      </div>
+                      <div>
+                        <Link
+                          href={`/produit/${line.productId}/`}
+                          className="text-[14px] font-bold text-cm-ink hover:text-cm-accent"
+                        >
+                          {line.name}
+                        </Link>
+                        <p className="mt-0.5 text-[12px] text-cm-ink-muted">
+                          {formatUsd(line.unitPriceUsd)} / unité · sous-total {formatUsd(line.subtotalUsd)}
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="flex items-center gap-2">
+                      <button
+                        type="button"
+                        aria-label={`Diminuer la quantité de ${line.name}`}
+                        onClick={() => setQty(line.productId, line.quantity - 1)}
+                        className="grid size-10 place-items-center border border-cm-line text-cm-ink hover:border-cm-ink"
+                      >
+                        −
+                      </button>
+                      <span className="w-10 text-center text-[14px] font-bold tabular-nums text-cm-ink" aria-live="polite">
+                        {line.quantity}
+                      </span>
+                      <button
+                        type="button"
+                        aria-label={`Augmenter la quantité de ${line.name}`}
+                        onClick={() => setQty(line.productId, line.quantity + 1)}
+                        className="grid size-10 place-items-center border border-cm-line text-cm-ink hover:border-cm-ink"
+                      >
+                        +
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => remove(line.productId)}
+                        className="ml-2 min-h-10 px-2 text-[12px] text-cm-ink-muted underline hover:text-cm-accent"
+                      >
+                        Retirer
+                      </button>
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+
+          {wishProducts.length > 0 && (
+            <section aria-labelledby="titre-favoris" className="mt-4 flex flex-col gap-3">
+              <h2 id="titre-favoris" className="text-lg">Favoris</h2>
+              <ul className="divide-y divide-cm-line border border-cm-line bg-white">
+                {wishProducts.map((p) => (
+                  <li key={p.id} className="flex items-center gap-3 p-4">
+                    <span className="flex-1 text-[14px] font-medium text-cm-ink">{p.name}</span>
+                    <button
+                      type="button"
+                      onClick={() => moveWishToCart(p.id)}
+                      className="min-h-10 px-3 text-[12px] font-bold uppercase tracking-wide text-cm-accent"
+                    >
+                      Ajouter à ma liste
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => toggleWish(p.id)}
+                      className="min-h-10 px-2 text-[12px] text-cm-ink-muted underline"
+                    >
+                      Retirer
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+        </section>
+
+        <aside
+          aria-labelledby="titre-envoi"
+          className="h-fit border border-cm-line bg-white p-5 lg:sticky lg:top-32"
         >
-          {showPreview ? "Masquer le message" : "Prévisualiser le message"}
-        </button>
+          <h2 id="titre-envoi" className="text-lg">Envoyer à notre équipe</h2>
 
-        {showPreview && (
-          <pre className="max-h-64 overflow-auto whitespace-pre-wrap rounded-xl bg-cm-paper p-3 text-xs leading-relaxed">
-            {message}
-          </pre>
-        )}
+          <div className="mt-4 flex items-baseline justify-between border-b border-cm-line pb-4">
+            <span className="text-[13px] text-cm-ink-muted">Total général</span>
+            <span className="text-[26px] font-bold tabular-nums text-cm-ink">{formatUsd(priced.totalUsd)}</span>
+          </div>
 
-        <a
-          href={priced.lines.length === 0 ? undefined : waLink}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-disabled={priced.lines.length === 0}
-          className={`flex min-h-12 items-center justify-center rounded-xl bg-[#25D366] px-4 font-semibold text-white ${
-            priced.lines.length === 0 ? "pointer-events-none opacity-50" : ""
-          }`}
-        >
-          Envoyer sur WhatsApp
-        </a>
-        <p className="text-xs text-cm-ink-muted">
-          Aucun paiement en ligne. Un membre de notre équipe prend le relais sur WhatsApp.
-        </p>
-      </aside>
-    </div>
+          {estimatedPrices && (
+            <p className="mt-3 text-[12px] leading-relaxed text-cm-ink-muted">
+              Prix estimés : notre équipe confirme le tarif final.
+            </p>
+          )}
+
+          <button
+            type="button"
+            onClick={() => setShowPreview((v) => !v)}
+            aria-expanded={showPreview}
+            disabled={priced.lines.length === 0}
+            className="btn btn-outline mt-4 w-full disabled:opacity-50"
+          >
+            {showPreview ? "Masquer le message" : "Prévisualiser le message"}
+          </button>
+
+          {showPreview && (
+            <pre className="mt-3 max-h-64 overflow-auto whitespace-pre-wrap border border-cm-line bg-[#f5f5f5] p-3 text-[12px] leading-relaxed text-cm-ink">
+              {message}
+            </pre>
+          )}
+
+          <a
+            href={priced.lines.length === 0 ? undefined : waLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-disabled={priced.lines.length === 0}
+            className={`btn btn-wa mt-3 w-full ${priced.lines.length === 0 ? "pointer-events-none opacity-50" : ""}`}
+          >
+            Envoyer sur WhatsApp
+          </a>
+          <p className="mt-3 text-[12px] leading-relaxed text-cm-ink-muted">
+            Aucun paiement en ligne. Un membre de notre équipe prend le relais sur WhatsApp.
+          </p>
+        </aside>
+      </div>
+    </>
   );
 }

@@ -1,28 +1,49 @@
 import Link from "next/link";
 import type { Product } from "@/lib/catalogue";
+import { subcategoryLabel } from "@/lib/category-labels";
 import { formatUsd } from "@/lib/whatsapp/message";
 
-// Carte produit. Image : placeholder tant que les photos ne sont pas fournies (voir PRD, questions ouvertes).
 export function ProductCard({ product }: { product: Product }) {
+  const image = product.images[0];
+
   return (
     <Link
       href={`/produit/${product.id}/`}
-      className="group flex flex-col overflow-hidden rounded-[16px] border border-cm-line bg-cm-surface shadow-[0_1px_2px_rgb(0_0_0/0.06)] transition-shadow duration-200 hover:shadow-[0_8px_24px_rgb(0_0_0/0.08)] focus-visible:outline-2 focus-visible:outline-cm-accent"
+      className="group flex h-full flex-col overflow-hidden rounded-[4px] border border-cm-line bg-white transition duration-200 hover:border-cm-ink/40 hover:shadow-[0_10px_24px_rgb(0_0_0/0.08)]"
     >
-      <div className="relative aspect-square bg-cm-paper" aria-hidden>
-        <div className="absolute inset-0 flex items-center justify-center p-6 text-center">
-          <span className="font-display text-2xl font-bold text-cm-ink/20">{product.id}</span>
-        </div>
+      <div className="relative aspect-square overflow-hidden bg-cm-panel">
+        {image ? (
+          <img
+            src={image}
+            alt={product.name}
+            loading="lazy"
+            className="size-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+          />
+        ) : (
+          <span className="absolute inset-0 grid place-items-center px-4 text-center text-[13px] font-semibold text-cm-ink-muted">
+            {product.id}
+          </span>
+        )}
+        {product.priceIsEstimate && (
+          <span className="absolute left-2 top-2 bg-white/90 px-2 py-1 text-[10px] font-bold uppercase tracking-wide text-cm-ink-muted">
+            Prix indicatif
+          </span>
+        )}
       </div>
-      <div className="flex flex-1 flex-col gap-2 p-4">
-        <p className="text-xs uppercase tracking-wide text-cm-ink-muted">{product.category}</p>
-        <h3 className="line-clamp-2 text-base font-semibold leading-snug">{product.name}</h3>
-        <p className="mt-auto text-lg font-semibold text-cm-accent">
-          {formatUsd(product.priceUsd)}
-          {product.priceIsEstimate && (
-            <span className="ml-2 align-middle text-xs font-normal text-cm-ink-muted">estimation</span>
-          )}
+
+      <div className="flex flex-1 flex-col gap-1.5 border-t border-cm-line p-4">
+        <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-cm-ink-muted">
+          {subcategoryLabel(product.subcategory, product.category)}
         </p>
+        <h3 className="line-clamp-2 text-[15px] font-bold leading-snug text-cm-ink group-hover:text-cm-accent">
+          {product.name}
+        </h3>
+        <div className="mt-auto flex items-end justify-between gap-2 pt-2">
+          <p className="text-[17px] font-bold text-cm-ink">{formatUsd(product.priceUsd)}</p>
+          <span className="text-[10px] font-bold uppercase tracking-wide text-cm-ink-muted group-hover:text-cm-accent">
+            Voir →
+          </span>
+        </div>
       </div>
     </Link>
   );

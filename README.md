@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ChineMaxx — site vitrine catalogue
 
-## Getting Started
+Site de présentation du catalogue ChineMaxx (matériel agricole, engins de chantier, camions,
+machines à briques, levage, motos/tricycles, groupes électrogènes, autres équipements).
+Next.js 15 (App Router) + Tailwind v4, **export statique** : aucun serveur ni base de données.
 
-First, run the development server:
+## Commandes
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # génère out/ (export statique)
+npm test         # tests unitaires (vitest)
+npm run preview  # sert out/ en local
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Chemin | Rôle |
+| --- | --- |
+| `app/` | pages : accueil, `/catalogue`, `/produit/[id]`, `/panier` |
+| `components/` | bannière, en-tête, pied de page, cartes, galerie, panier |
+| `data/catalogues/*.json` | données produits **d'origine** (anglais, extraites du catalogue PDF) |
+| `data/i18n/fr.json` | traduction française par identifiant produit (surcharge appliquée au build) |
+| `lib/catalogue.ts` | accès aux données + fusion FR + chemins d'images |
+| `public/images/` | photos produit extraites du catalogue (`_map.json` = produit → fichiers) |
+| `public/brand/` | logo détouré, bannière, visuels d'ambiance (`brand/amb/`) |
+| `produit/DESIGN-SYSTEM.md` | charte : couleurs, typo, composants, règles de contenu |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Modifier le contenu
 
-## Learn More
+- **Traduction** : les textes français vivent dans `data/i18n/fr.json`. Une fiche absente de ce
+  fichier s'affiche en anglais (aucune casse de build).
+- **Photos** : déposer le fichier dans `public/images/` puis l'ajouter à la liste du produit dans
+  `public/images/_map.json`.
+- **Nouveau catalogue** : ajouter le JSON dans `data/catalogues/` et l'enregistrer dans
+  `lib/catalogue.ts` (tableau `catalogues`).
 
-To learn more about Next.js, take a look at the following resources:
+## Déploiement
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+`npm run build` produit un dossier `out/` entièrement statique, déployable tel quel
+(GitHub Pages, Nginx, Caddy, conteneur). Si le site n'est pas servi à la racine du domaine,
+définir `NEXT_PUBLIC_BASE_PATH` avant le build (ex. `/chinemaxx`).

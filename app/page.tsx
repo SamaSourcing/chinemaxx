@@ -1,100 +1,147 @@
+import { asset } from "@/lib/asset";
 import Link from "next/link";
+import { CategoryTiles, type CategoryTile } from "@/components/category-tiles";
+import { HighlightsRow } from "@/components/highlights-row";
 import { ProductCard } from "@/components/product-card";
-import { HeroCarousel } from "@/components/hero-carousel";
-import { getCategories, getPriorityProducts, catalogues } from "@/lib/catalogue";
+import { SiteHero } from "@/components/site-hero";
+import { getAllProducts, getCategories, getPriorityProducts } from "@/lib/catalogue";
+import { categoryLabel, categorySlug, categoryTile } from "@/lib/category-labels";
+import { buildWhatsAppLink } from "@/lib/whatsapp/message";
+
+const WA = buildWhatsAppLink("Bonjour ChineMaxx, je souhaite un devis pour du matériel.");
 
 export default function HomePage() {
-  const featured = getPriorityProducts(6);
-  const carouselSlides = featured.filter((p) => p.images.length > 0).slice(0, 5);
-  const categories = getCategories();
+  const all = getAllProducts();
+  const featured = getPriorityProducts(8);
+
+  const tiles: CategoryTile[] = getCategories().map((category) => {
+    const products = all.filter((p) => p.category === category);
+    const withImage = products.find((p) => p.images.length > 0);
+    return {
+      name: categoryLabel(category),
+      slug: categorySlug(category),
+      count: products.length,
+      image: categoryTile(category) ?? withImage?.images[0],
+    };
+  });
 
   return (
     <>
-      {carouselSlides.length > 0 && (
-        <section className="mx-auto max-w-6xl px-4 pt-8">
-          <HeroCarousel slides={carouselSlides} />
-        </section>
-      )}
+      <SiteHero />
+      <HighlightsRow />
+      <CategoryTiles tiles={tiles} />
 
-      <section className="mx-auto grid max-w-6xl gap-6 px-4 py-16 md:py-24">
-        <p className="text-sm font-semibold uppercase tracking-widest text-cm-accent">Fabriqué en Chine · Sélection</p>
-        <h1 className="font-display max-w-3xl text-4xl font-bold leading-tight md:text-6xl">
-          Composez votre liste, recevez votre devis sur WhatsApp.
-        </h1>
-        <p className="max-w-2xl text-lg text-cm-ink-muted">
-          Parcourez {catalogues.map((c) => c.label).join(", ")} et d&apos;autres fournisseurs. Ajoutez vos références,
-          puis envoyez la liste à notre équipe. Aucun paiement en ligne.
-        </p>
-        <div className="flex flex-col gap-3 sm:flex-row">
-          <Link
-            href="/catalogue/"
-            className="inline-flex min-h-12 items-center justify-center rounded-xl bg-cm-accent px-6 font-semibold text-white hover:bg-cm-accent-hover"
-          >
-            Voir le catalogue
-          </Link>
-          <Link
-            href="/panier/"
-            className="inline-flex min-h-12 items-center justify-center rounded-xl border border-cm-line bg-cm-surface px-6 font-medium"
-          >
-            Ouvrir ma liste
-          </Link>
+      <section id="approche" className="scroll-mt-32 border-t border-cm-line bg-[#f5f5f5] py-14 md:py-20">
+        <div className="container-cm grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+          <div className="relative">
+            <div className="overflow-hidden rounded-[4px] border border-cm-line bg-white">
+              <img
+                src={asset("/images/howo-dump-truck-1.jpg")}
+                alt="Gamme de camions HOWO bennes, citernes et porteurs"
+                className="aspect-[4/3] w-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div className="absolute -bottom-6 right-4 hidden bg-cm-dark px-6 py-5 text-white sm:block">
+              <p className="text-[26px] font-bold leading-none">130+</p>
+              <p className="mt-1 text-[11px] uppercase tracking-[0.14em] text-white/60">Références au catalogue</p>
+            </div>
+          </div>
+
+          <div>
+            <p className="eyebrow">Notre approche</p>
+            <h2 className="section-title mt-2 max-w-lg">Un approvisionnement direct, sans intermédiaire</h2>
+            <p className="mt-4 max-w-xl text-[15px] leading-relaxed">
+              Nous travaillons avec un réseau de fabricants chinois sélectionnés. Chaque référence est vérifiée avant
+              d&apos;entrer au catalogue, et chaque demande est chiffrée par une personne de l&apos;équipe — pas par un
+              formulaire automatique.
+            </p>
+
+            <ul className="mt-6 space-y-3">
+              {[
+                "Prix à la source, sans marge cachée",
+                "Fiches techniques et photos réelles sur demande",
+                "Contrôle qualité et documentation export",
+              ].map((item) => (
+                <li key={item} className="flex items-start gap-3 text-[14px] text-cm-ink">
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="mt-0.5 size-5 shrink-0 text-cm-accent"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M20 6L9 17l-5-5" />
+                  </svg>
+                  {item}
+                </li>
+              ))}
+            </ul>
+
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link href="/catalogue/" className="btn btn-primary">
+                Composer ma liste
+              </Link>
+              <a href={WA} target="_blank" rel="noopener noreferrer" className="btn btn-outline">
+                Nous écrire
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section aria-labelledby="categories" className="mx-auto max-w-6xl px-4 py-10">
-        <h2 id="categories" className="font-display mb-6 text-2xl font-bold">
-          Catégories
-        </h2>
-        <ul className="grid grid-cols-2 gap-3 md:grid-cols-3">
-          {categories.map((c) => (
-            <li key={c}>
-              <Link
-                href={`/catalogue/#${encodeURIComponent(c.toLowerCase().replace(/\s+/g, "-"))}`}
-                className="flex min-h-14 items-center rounded-2xl border border-cm-line bg-cm-surface px-4 font-medium hover:border-cm-accent"
-              >
-                {c}
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      {featured.length > 0 && (
-        <section aria-labelledby="best" className="mx-auto max-w-6xl px-4 py-10">
-          <div className="mb-6 flex items-end justify-between">
-            <h2 id="best" className="font-display text-2xl font-bold">
-              Références phares
-            </h2>
-            <Link href="/catalogue/" className="text-sm font-medium text-cm-accent">
+      <section aria-labelledby="phares" className="bg-white py-14 md:py-20">
+        <div className="container-cm">
+          <div className="flex flex-wrap items-end justify-between gap-4 border-b border-cm-line pb-5">
+            <div>
+              <p className="eyebrow">Références phares</p>
+              <h2 id="phares" className="section-title mt-2">Sélection du moment</h2>
+            </div>
+            <Link
+              href="/catalogue/"
+              className="text-[13px] font-bold uppercase tracking-wide text-cm-ink underline decoration-cm-accent decoration-2 underline-offset-4 hover:text-cm-accent"
+            >
               Tout voir
             </Link>
           </div>
-          <ul className="grid grid-cols-2 gap-4 md:grid-cols-3">
-            {featured.map((p) => (
-              <li key={p.id}>
-                <ProductCard product={p} />
+
+          <ul className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
+            {featured.map((product) => (
+              <li key={product.id}>
+                <ProductCard product={product} />
               </li>
             ))}
           </ul>
-        </section>
-      )}
+        </div>
+      </section>
 
-      <section aria-labelledby="confiance" className="mx-auto max-w-6xl px-4 py-12">
-        <h2 id="confiance" className="sr-only">
-          Pourquoi nous choisir
-        </h2>
-        <ul className="grid gap-4 md:grid-cols-3">
-          {[
-            ["Un humain au bout", "Chaque liste est traitée par un membre de l'équipe sur WhatsApp."],
-            ["Pas de paiement en ligne", "Vous recevez un devis avant tout engagement."],
-            ["Prix indicatifs signalés", "Les prix marqués « estimation » sont confirmés par notre équipe."],
-          ].map(([title, text]) => (
-            <li key={title} className="rounded-2xl border border-cm-line bg-cm-surface p-5">
-              <p className="font-semibold">{title}</p>
-              <p className="mt-1 text-sm text-cm-ink-muted">{text}</p>
-            </li>
-          ))}
-        </ul>
+      <section id="contact" className="scroll-mt-32 bg-cm-dark py-14 text-white md:py-16">
+        <div className="container-cm grid items-center gap-8 md:grid-cols-[1.4fr_1fr]">
+          <div>
+            <p className="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.2em] text-cm-accent">
+              <span aria-hidden className="h-[3px] w-8 bg-cm-accent" />
+              Prêt à démarrer
+            </p>
+            <h2 className="mt-3 max-w-xl text-2xl text-white md:text-[32px]">
+              Vous avez déjà une liste ? Envoyez-la nous.
+            </h2>
+            <p className="mt-3 max-w-xl text-[15px] text-white/70">
+              Un membre de l&apos;équipe chiffre vos références et revient vers vous sous 24 h ouvrées avec un devis
+              détaillé. Aucun paiement en ligne.
+            </p>
+          </div>
+          <div className="flex flex-col gap-3 md:items-end">
+            <a href={WA} target="_blank" rel="noopener noreferrer" className="btn btn-primary w-full md:w-auto">
+              Envoyer ma liste sur WhatsApp
+            </a>
+            <Link href="/catalogue/" className="btn btn-on-dark w-full md:w-auto">
+              Parcourir le catalogue
+            </Link>
+          </div>
+        </div>
       </section>
     </>
   );

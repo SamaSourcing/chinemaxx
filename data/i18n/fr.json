@@ -1,0 +1,486 @@
+{
+  "DZDS-504": {
+    "name": "Tracteur DZDS-504 (4x4, plateau ouvert)",
+    "description": "Tracteur agricole à quatre roues motrices, carrosserie rouge marquée « MACHINERY DZDS-504 »."
+  },
+  "DZDS-904": {
+    "name": "Tracteur DZDS-904 (cabine)",
+    "description": "Tracteur à cabine, présenté en couverture du catalogue."
+  },
+  "DZDS-1004": {
+    "name": "Tracteur DZDS-1004 (cabine, 4x4)",
+    "description": "Tracteur à cabine et transmission intégrale, photographié au travail dans plusieurs scènes de terrain."
+  },
+  "tractor-series-p5": {
+    "name": "Gamme de tracteurs diesel DZDS (cabine et plateau ouvert)",
+    "description": "Gamme de tracteurs diesel en versions cabine et plateau ouvert, avec schéma légendé de la transmission et pièces de ligne d'entraînement."
+  },
+  "series-disc-plough-p6": {
+    "name": "Charrue à disques série",
+    "description": "Charrue à disques en configurations 3, 4 et 5 disques."
+  },
+  "heavy-duty-disc-plough-p6": {
+    "name": "Charrue à disques renforcée",
+    "description": "Charrue à disques lourde pour travail profond en sol dur."
+  },
+  "light-duty-disc-harrow-p6": {
+    "name": "Déchaumeuse à disques légère",
+    "description": "Pulvériseur à disques pour préparation du lit de semis, plusieurs largeurs de trains."
+  },
+  "share-and-reversible-plough-p6": {
+    "name": "Charrue à versoir et charrue réversible hydraulique",
+    "description": "Charrues à versoir et charrues réversibles hydrauliques en plusieurs tailles."
+  },
+  "weeding-machine-p6": {
+    "name": "Bineuse",
+    "description": "Bineuse inter-rangs pour montage sur tracteur."
+  },
+  "rotary-tiller-rotavator-p6": {
+    "name": "Motobineuse rotative / rotavator",
+    "description": "Motobineuse portée sur tracteur, plusieurs largeurs."
+  },
+  "tractor-trailer-p7": {
+    "name": "Remorque agricole",
+    "description": "Remorque deux roues attelée au tracteur, benne à ridelles, plusieurs coloris et dimensions."
+  },
+  "soil-ridger-p7": {
+    "name": "Butteur",
+    "description": "Butteur à attelage trois points pour former les billons."
+  },
+  "heavy-offset-disc-harrow-p7": {
+    "name": "Pulvériseur offset renforcé",
+    "description": "Grand pulvériseur offset à réglage d'angle hydraulique."
+  },
+  "series-potato-planter-p7": {
+    "name": "Planteuse de pommes de terre série",
+    "description": "Planteuse de pommes de terre avec trémies à semences et unités de plantation, versions multi-rangs."
+  },
+  "potato-harvester-p7": {
+    "name": "Arracheuse de pommes de terre",
+    "description": "Arracheuse à soc de levage et convoyeur."
+  },
+  "box-blade-p7": {
+    "name": "Lame niveleuse (box blade)",
+    "description": "Lame box à trois points pour nivellement et réglage du terrain."
+  },
+  "mower-p7": {
+    "name": "Faucheuse (rotative / à barre, portée)",
+    "description": "Faucheuse portée sur tracteur pour herbe et fourrage."
+  },
+  "hay-rake-p7": {
+    "name": "Andaineuse",
+    "description": "Andaineuse à roues pour mise en andains."
+  },
+  "walking-tractor-p8": {
+    "name": "Motoculteur à fraise rotative (diesel)",
+    "description": "Motoculteur deux roues diesel avec fraise rotative et accessoires."
+  },
+  "crawler-mini-tiller-p8": {
+    "name": "Mini motoculteur chenillé avec lame",
+    "description": "Motoculteur chenillé équipé d'une lame frontale."
+  },
+  "mini-tractor-p9": {
+    "name": "Mini tracteur (4 roues, plateau ouvert)",
+    "description": "Mini tracteur compact à quatre roues pour petites exploitations et vergers."
+  },
+  "implements-group-p9": {
+    "name": "Accessoires pour motoculteur (charrue, butteur, planteuse, fraise, remorque)",
+    "description": "Gamme d'accessoires pour motoculteurs deux roues."
+  },
+  "feed-pellet-mill-p10": {
+    "name": "Presse à granulés d'aliments",
+    "description": "Machine à granuler qui compresse tiges de maïs, tourteau de soja, paille, herbe et balles de riz en granulés d'alimentation animale."
+  },
+  "grass-shredder-p10": {
+    "name": "Broyeur-coupeur de fourrage intégré",
+    "description": "Broyeuse qui coupe et déchiquette paille fraîche ou sèche, herbe, tiges et adventices en segments de fourrage ; peut aussi concasser le grain."
+  },
+  "multi-grinder-p10": {
+    "name": "Broyeur polyvalent",
+    "description": "Broyeur pour céréales, céréales secondaires, épices, plantes médicinales, aliments, coquilles et minerais fins."
+  },
+  "hay-cutter-p11": {
+    "name": "Hache-paille",
+    "description": "Coupe la paille de céréales et le fourrage pour la préparation d'aliments du bétail."
+  },
+  "rice-huller-p11": {
+    "name": "Décortiqueuse de riz",
+    "description": "Retire la balle du riz paddy par broyage entre rouleaux caoutchouc et friction."
+  },
+  "peanut-sheller-p11": {
+    "name": "Écaleuse d'arachides",
+    "description": "Machine compacte et légère qui retire les coques d'arachide par barres striées, grilles, plaques concaves et ventilateur."
+  },
+  "corn-thresher-p11": {
+    "name": "Égreneuse à maïs",
+    "description": "Sépare les grains de maïs de l'épi par action mécanique ; plusieurs tailles et entraînements."
+  },
+  "screw-oil-press-p11": {
+    "name": "Presse à huile à vis",
+    "description": "Presse à huile continue à vis : alimentation, extraction de l'huile et formation du tourteau en une passe."
+  },
+  "crawler-combine-harvester-p40": {
+    "name": "Moissonneuse-batteuse chenillée (petite)",
+    "description": "Petite moissonneuse-batteuse chenillée pour céréales."
+  },
+  "wheel-loader-p12": {
+    "name": "Chargeuse sur pneus",
+    "description": "Chargeuse à quatre roues avec godet frontal, plusieurs tailles."
+  },
+  "crawler-excavator-p12": {
+    "name": "Pelle chenillée (mini et grande)",
+    "description": "Pelles sur chenilles de plusieurs tailles, présentées pages 12 et 13."
+  },
+  "backhoe-loader-p12": {
+    "name": "Chargeuse-pelleteuse",
+    "description": "Chargeuse avec godet frontal et bras excavateur arrière."
+  },
+  "forklift-p12": {
+    "name": "Chariot élévateur",
+    "description": "Chariot élévateur à contrepoids en plusieurs classes de tonnage ; versions diesel et électriques page 13."
+  },
+  "road-roller-p12": {
+    "name": "Compacteur monocylindre",
+    "description": "Compacteur monocylindre à conducteur porté pour sols et enrobés."
+  },
+  "vibratory-roller-p13": {
+    "name": "Compacteur vibrant à double bille (conduite à pied)",
+    "description": "Petit compacteur vibrant à deux billes, opérateur à pied."
+  },
+  "telehandler-p13": {
+    "name": "Chariot télescopique",
+    "description": "Chariot à flèche télescopique avec fourches."
+  },
+  "small-mobile-brick-machine": {
+    "name": "Petite machine à blocs mobile",
+    "description": "Presse à blocs mobile compacte sur roues."
+  },
+  "diesel-moving-brick-machine-A": {
+    "name": "Machine à blocs mobile diesel (A)",
+    "description": "Presse à blocs mobile motorisée diesel, version à rendement supérieur."
+  },
+  "diesel-moving-brick-machine-B": {
+    "name": "Machine à blocs mobile diesel (B)",
+    "description": "Presse à blocs mobile diesel, version à châssis agrandi."
+  },
+  "4-35A": {
+    "name": "Machine à mouler les blocs 4-35A",
+    "description": "Presse à blocs stationnaire avec plateau 850 × 550 × 30 mm."
+  },
+  "4-30B": {
+    "name": "Machine à mouler les blocs 4-30B avec trémie",
+    "description": "Presse à blocs avec trémie intégrée et plateau 850 × 550 × 30 mm."
+  },
+  "diesel-clay-brick-machine": {
+    "name": "Machine à briques d'argile diesel",
+    "description": "Machine à briques d'argile entraînée par moteur diesel, sur châssis compact."
+  },
+  "4-26C": {
+    "name": "Machine à briques 4-26C",
+    "description": "Presse à blocs à alimentation par convoyeur, plateau 850 × 620 × 30 mm."
+  },
+  "4-25B": {
+    "name": "Machine à blocs automatique 4-25B",
+    "description": "Presse à blocs automatique avec plateau 950 × 550 × 25 mm."
+  },
+  "3-15B": {
+    "name": "Machine à blocs automatique 3-15B",
+    "description": "Presse à blocs automatique avec plateau 680 × 535 × 30 mm."
+  },
+  "10-15": {
+    "name": "Machine à blocs hydraulique automatique 10-15",
+    "description": "Presse à blocs hydraulique entièrement automatique avec plateau 1 100 × 900 × 30 mm."
+  },
+  "automatic-whole-board-machine": {
+    "name": "Machine automatique de manutention de planches",
+    "description": "Machine automatique de manutention des planches/palettes."
+  },
+  "automatic-plastic-strapping-machine": {
+    "name": "Enrubanneuse automatique",
+    "description": "Cerclage automatique des paquets de blocs finis."
+  },
+  "pl-800-batching-machine": {
+    "name": "Doseur à deux trémies (PL 800)",
+    "description": "Centrale de dosage de granulats à deux trémies pour la ligne de blocs, modèle PL 800."
+  },
+  "film-wrapping-machine": {
+    "name": "Filmeuse",
+    "description": "Enveloppe les paquets de blocs finis dans un film plastique."
+  },
+  "manual-clay-brick-machine": {
+    "name": "Presse manuelle à briques d'argile",
+    "description": "Presse à briques d'argile à commande manuelle."
+  },
+  "color-fabric-vibrating-screen": {
+    "name": "Crible vibrant pour sables colorés",
+    "description": "Crible vibrant pour tamiser granulats et matières colorantes."
+  },
+  "4-45": {
+    "name": "Machine à blocs mobile grand format 4-45",
+    "description": "Grande presse à blocs mobile sur roues."
+  },
+  "double-shaft-mixer": {
+    "name": "Malaxeur à double arbre",
+    "description": "Malaxeur à deux arbres pour béton et mortier."
+  },
+  "howo-dump-truck": {
+    "name": "Camion benne HOWO",
+    "description": "Camion benne lourd, marquage HOWO."
+  },
+  "howo-truck-crane": {
+    "name": "Porteur HOWO avec grue auxiliaire",
+    "description": "Camion de charge équipé d'une grue hydraulique à flèche articulée."
+  },
+  "howo-cargo-truck": {
+    "name": "Camion plateau HOWO",
+    "description": "Camion plateau long à ridelles."
+  },
+  "howo-tanker-truck": {
+    "name": "Camion-citerne HOWO",
+    "description": "Cuve montée sur châssis HOWO (carburant ou eau)."
+  },
+  "howo-mixer-truck": {
+    "name": "Camion malaxeur HOWO",
+    "description": "Bétonnière à tambour rotatif sur châssis HOWO."
+  },
+  "howo-vacuum-truck": {
+    "name": "Camion hydrocureur HOWO",
+    "description": "Camion-citerne à vide pour eaux usées et déchets liquides."
+  },
+  "shacman-dump-truck-p21": {
+    "name": "Camion benne SHACMAN",
+    "description": "Camion benne lourd, marquage SHACMAN visible sur la cabine."
+  },
+  "light-cargo-truck-p21": {
+    "name": "Camion léger plateau (4x2)",
+    "description": "Camion de charge légère à plateau, plusieurs longueurs."
+  },
+  "tractor-head-p21": {
+    "name": "Tracteur routier (tête de traction)",
+    "description": "Tracteur de semi-remorque."
+  },
+  "box-van-truck-p21": {
+    "name": "Camion fourgon",
+    "description": "Camion à caisse fermée."
+  },
+  "truck-mounted-concrete-pump-p21": {
+    "name": "Pompe à béton sur camion",
+    "description": "Pompe à flèche montée sur châssis camion."
+  },
+  "passenger-coach-p21": {
+    "name": "Autocar / bus",
+    "description": "Modèles d'autocars et de bus présentés au catalogue."
+  },
+  "flatbed-semi-trailer-p22": {
+    "name": "Semi-remorque plateau (3 essieux, 40 pieds)",
+    "description": "Remorque plateau à train tridem."
+  },
+  "dump-semi-trailer-p22": {
+    "name": "Semi-remorque benne",
+    "description": "Benne basculante avec caisse à bascule latérale."
+  },
+  "stake-side-semi-trailer-p22": {
+    "name": "Semi-remorque à ridelles",
+    "description": "Remorques à ridelles et à claires-voies."
+  },
+  "truck-axles-suspension-p22": {
+    "name": "Essieux, ressorts à lames et suspensions de camion",
+    "description": "Essieux moteurs et essieux suiveurs avec suspension à lames."
+  },
+  "truck-engines-p22": {
+    "name": "Moteurs diesel de camion",
+    "description": "Ensembles moteurs diesel poids lourd photographiés en usine."
+  },
+  "truck-spare-parts-p22": {
+    "name": "Pièces détachées camion",
+    "description": "Disques d'embrayage, filtres, rotules, bielles et autres pièces."
+  },
+  "dovroad-prozax-sport": {
+    "name": "Gamme de pneus DOVROAD PROZAX SPORT",
+    "description": "Gamme présentée sous l'intitulé « pneus poids lourd » ; le tableau de tailles indique toutefois des dimensions ZR type tourisme de 18 à 20 pouces."
+  },
+  "dovroad-df122": {
+    "name": "Pneu camion DOVROAD DF122 (dessin directionnel)",
+    "description": "Pneu directionnel pour moyen et long trajet routier : bande de roulement droite et ondulée, faible résistance au roulement, bruit réduit."
+  },
+  "dovroad-df112": {
+    "name": "Pneu camion DOVROAD DF112 (dessin directionnel)",
+    "description": "Pneu directionnel pour usage routier, même famille de bande que le DF122."
+  },
+  "dovroad-da262": {
+    "name": "Pneu camion DOVROAD DA262 (dessin mixte)",
+    "description": "Pneu à dessin mixte pour toutes positions d'essieu ; motricité, freinage et adhérence sur sol mouillé ; bonne dissipation thermique."
+  },
+  "dovroad-dd622": {
+    "name": "Pneu camion DOVROAD DD622 (dessin arrière)",
+    "description": "Pneu d'essieu arrière pour court et moyen trajet sur revêtements mixtes et routes secondaires ; surface de contact large et longue durée de vie."
+  },
+  "dovroad-dd652": {
+    "name": "Pneu camion DOVROAD DD652 (blocs, essieu moteur)",
+    "description": "Pneu d'essieu moteur pour charges constantes sur long trajet et bonnes routes rapides ; gorges profondes et dessin à blocs."
+  },
+  "dovroad-dd662": {
+    "name": "Pneu camion DOVROAD DD662 (dessin arrière mixte)",
+    "description": "Pneu d'essieu arrière pour court et moyen trajet sur revêtement mixte ; grandes gorges longitudinales, usure plus lente, résistance au déchirement."
+  },
+  "dovroad-dd932-dd692-dd612-da222": {
+    "name": "DOVROAD DA222, DD932, DD692, DD612 (autres dessins)",
+    "description": "Dessins complémentaires DOVROAD : mixte (DA222), carrière (DD932) et arrière (DD692, DD612)."
+  },
+  "self-propelled-scissor-lift-p28": {
+    "name": "Plateforme élévatrice mobile automotrice (ciseaux)",
+    "description": "Plateforme ciseaux électrique automotrice avec plancher de travail garde-corps."
+  },
+  "hand-push-scissor-lift-p29": {
+    "name": "Plateforme élévatrice mobile à poussée manuelle (ciseaux)",
+    "description": "Plateforme ciseaux à déplacement manuel sur quatre roues."
+  },
+  "vehicle-mounted-lift-p29": {
+    "name": "Plateforme élévatrice sur porteur",
+    "description": "Plateforme ciseaux montée sur châssis de tricycle électrique."
+  },
+  "plug-in-electric-lifting-scaffold-p28": {
+    "name": "Échafaudage élévateur électrique à broche",
+    "description": "Échafaudage élévateur électrique à mât sur base à roulettes avec stabilisateurs."
+  },
+  "goods-lift-hydraulic-p28": {
+    "name": "Monte-charge (plateforme verticale)",
+    "description": "Monte-charge vertical à cage garde-corps, plusieurs hauteurs ; versions hydraulique et électrique."
+  },
+  "suspended-cradle-p28": {
+    "name": "Plateforme de travail suspendue (nacelle)",
+    "description": "Plateforme de travail métallique suspendue avec treuil, pour façades et bâtiment."
+  },
+  "manual-pallet-stacker-p36": {
+    "name": "Gerbeur manuel",
+    "description": "Gerbeur à commande manuelle avec mât à fourches."
+  },
+  "electric-stacker-p36": {
+    "name": "Gerbeur électrique (accompagné)",
+    "description": "Gerbeur électrique à conduite accompagnée avec fourches et timon."
+  },
+  "electric-pallet-truck-p36": {
+    "name": "Transpalette électrique",
+    "description": "Transpalette électrique à relevage."
+  },
+  "scissor-lift-table-p36": {
+    "name": "Table élévatrice à ciseaux",
+    "description": "Table élévatrice ciseaux mobile sur roulettes."
+  },
+  "auto-rickshaw-dudu-p32": {
+    "name": "Tuk-tuk (DuDu car) 200 cm³",
+    "description": "Tricycle passagers à moteur 200 cm³ refroidi à eau et amortisseurs hydrauliques pour routes dégradées."
+  },
+  "cargo-tricycle-p32": {
+    "name": "Tricycle utilitaire (plateau)",
+    "description": "Tricycle utilitaire à plateau à ridelles."
+  },
+  "dump-tricycle-p32": {
+    "name": "Tricycle benne",
+    "description": "Benne tricycle à basculement hydraulique."
+  },
+  "motor-tricycle-range-p33": {
+    "name": "Gamme de tricycles motorisés (utilitaire, benne, cabine)",
+    "description": "Galerie de tricycles utilitaires, bennes, cabines et passagers en plusieurs coloris."
+  },
+  "commuter-motorcycle-range-p34": {
+    "name": "Gamme de motos urbaines",
+    "description": "Six motos urbaines présentées, dont modèles à cadre ouvert et avec panier."
+  },
+  "electric-cargo-tricycle-p34": {
+    "name": "Tricycle utilitaire électrique",
+    "description": "Véhicule utilitaire électrique à trois roues, plateau ou benne."
+  },
+  "electric-scooter-range-p34": {
+    "name": "Gamme de scooters et motos électriques",
+    "description": "Plusieurs scooters et motos électriques avec panier ou selle cargo."
+  },
+  "diesel-generator-silent-p35": {
+    "name": "Groupe électrogène diesel (capotage insonorisé)",
+    "description": "Groupe diesel sous capot insonorisé avec tableau de commande et prises ; marque DZDS."
+  },
+  "diesel-generator-open-frame-p35": {
+    "name": "Groupe électrogène diesel (châssis ouvert, mobile)",
+    "description": "Groupe diesel portable sur roues, châssis ouvert."
+  },
+  "gasoline-generator-p35": {
+    "name": "Groupe électrogène essence",
+    "description": "Groupe essence avec prises et tableau de commande."
+  },
+  "diesel-water-pump-p35": {
+    "name": "Motopompe diesel",
+    "description": "Pompe à eau à moteur diesel sur châssis, plusieurs diamètres de refoulement."
+  },
+  "oil-immersed-transformer-100kva-p39": {
+    "name": "Transformateur 100 kVA immergé dans l'huile, tout aluminium",
+    "description": "Transformateur de distribution immergé, bobinages tout aluminium, cuve à ailettes, traversées et robinet de vidange."
+  },
+  "pad-mounted-substation-p39": {
+    "name": "Poste de transformation préfabriqué (cabine)",
+    "description": "Poste compact fermé intégrant transformateur et appareillage."
+  },
+  "transformer-accessories-p39": {
+    "name": "Accessoires de transformateur (traversées, isolateurs, robinets, relais)",
+    "description": "Traversées, isolateurs, relais Buchholz, thermomètres, robinets et enveloppes."
+  },
+  "water-well-drilling-rig-trailer-p30": {
+    "name": "Foreuse de puits (sur remorque / skid)",
+    "description": "Foreuse rotative sur remorque ou skid avec entraînement moteur."
+  },
+  "crawler-drilling-rig-p30": {
+    "name": "Foreuse chenillée",
+    "description": "Foreuse sur chenilles pour terrains accidentés."
+  },
+  "truck-mounted-drilling-rig-p30": {
+    "name": "Foreuse sur camion (châssis HOWO)",
+    "description": "Grande foreuse montée sur châssis camion HOWO."
+  },
+  "jaw-crusher-p31": {
+    "name": "Concasseur à mâchoires",
+    "description": "Concasseur à mâchoires en plusieurs tailles, sur bâti fixe ou chariot."
+  },
+  "hammer-crusher-p31": {
+    "name": "Concasseur à marteaux",
+    "description": "Broyeur à marteaux pour concassage fin de pierre et autres matériaux."
+  },
+  "mobile-crushing-plant-p31": {
+    "name": "Station de concassage mobile (sur roues)",
+    "description": "Unité de concassage mobile sur roues avec moteur diesel et trémie d'alimentation."
+  },
+  "water-sachet-packing-machine-p37": {
+    "name": "Conditionneuse de sachets et poches de liquide",
+    "description": "Machine verticale form-fill-seal pour sachets et poches d'eau."
+  },
+  "ro-water-treatment-p37": {
+    "name": "Système de traitement d'eau par osmose inverse (RO) industriel",
+    "description": "Unité RO sur skid, châssis inox, membranes et bac d'adoucissement, plusieurs capacités."
+  },
+  "portable-diesel-concrete-mixer-p38": {
+    "name": "Bétonnière diesel portable (cuve)",
+    "description": "Bétonnière à cuve sur remorque ou support, entraînement diesel, plusieurs capacités."
+  },
+  "mixer-pump-trailer-p38": {
+    "name": "Pompe à béton avec malaxeur (sur remorque)",
+    "description": "Malaxeur à cuve associé à une pompe à béton sur remorque ; code modèle partiellement lisible sur la remorque."
+  },
+  "mixer-truck-p38": {
+    "name": "Camion malaxeur (tambour sur porteur)",
+    "description": "Malaxeur à tambour monté sur châssis tricycle ou camion."
+  },
+  "crawler-bulldozer-p40": {
+    "name": "Bouteur chenillé",
+    "description": "Bouteur sur chenilles avec lame frontale."
+  },
+  "wheeled-excavator-p40": {
+    "name": "Pelle sur pneus",
+    "description": "Excavatrice montée sur roues."
+  },
+  "concrete-batching-plant-p40": {
+    "name": "Centrale à béton (silos)",
+    "description": "Centrale de dosage avec silos à ciment et malaxeur."
+  },
+  "power-trowel-p40": {
+    "name": "Hélicoptère à béton (finition)",
+    "description": "Hélicoptère à conduite à pied pour la finition des dallages."
+  }
+}
