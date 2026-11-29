@@ -254,7 +254,7 @@ export function CartView() {
           {sent && (
             <p className="mt-3 border border-cm-line bg-[#f5f5f5] px-3 py-2 text-[12px] leading-relaxed text-cm-ink">
               {sent === "image" && "Message et visuel transmis à WhatsApp. Votre liste a été vidée."}
-              {sent === "lien" && "Message et reflet de votre liste transmis à WhatsApp. Votre liste a été vidée."}
+              {sent === "lien" && "Message et récapitulatif transmis à WhatsApp. Votre liste a été vidée."}
               {sent === "copie" && "Message copié : collez-le dans WhatsApp."}
             </p>
           )}
