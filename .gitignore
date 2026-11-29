@@ -45,3 +45,6 @@ next-env.d.ts
 .cto-toolkit/
 .anchor/
 *.log
+
+# Scans de catalogue (sources brutes, non déployées)
+/public/images/*.jpg

@@ -36,7 +36,7 @@ export default function HomePage() {
           <div className="relative">
             <div className="overflow-hidden rounded-[4px] border border-cm-line bg-white">
               <img
-                src={asset("/images/howo-dump-truck-1.jpg")}
+                src={asset("/brand/tiles/truck.jpg")}
                 alt="Gamme de camions HOWO bennes, citernes et porteurs"
                 className="aspect-[4/3] w-full object-cover"
                 loading="lazy"
