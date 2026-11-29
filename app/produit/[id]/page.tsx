@@ -7,7 +7,7 @@ import { ProductCard } from "@/components/product-card";
 import { ProductGallery } from "@/components/product-gallery";
 import { getAllProducts, getProductById, getSimilarProducts } from "@/lib/catalogue";
 import { categoryLabel, categorySlug, subcategoryLabel } from "@/lib/category-labels";
-import { buildWhatsAppLink, formatUsd } from "@/lib/whatsapp/message";
+import { buildMessage, buildWhatsAppLink, formatUsd, SITE_ORIGIN } from "@/lib/whatsapp/message";
 
 // Export statique : une page par produit, générée au build.
 export function generateStaticParams() {
@@ -29,7 +29,19 @@ export default async function ProductPage({ params }: Props) {
 
   const similar = getSimilarProducts(product, 4);
   const waLink = buildWhatsAppLink(
-    `Bonjour ChineMaxx, je souhaite un devis pour : ${product.name} (réf. ${product.id}).`,
+    buildMessage(
+      [
+        {
+          productId: product.id,
+          name: product.name,
+          quantity: 1,
+          unitPriceUsd: product.priceUsd,
+          subtotalUsd: product.priceUsd,
+        },
+      ],
+      product.priceUsd,
+      { origin: SITE_ORIGIN, estimatedPrices: product.priceIsEstimate },
+    ),
   );
 
   return (

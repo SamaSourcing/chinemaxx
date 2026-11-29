@@ -86,5 +86,6 @@ export function useCart() {
     remove: (productId: string) => update(removeFromCart(snapshot, productId)),
     toggleWish: (productId: string) => update(toggleWishlist(snapshot, productId)),
     moveWishToCart: (productId: string) => update(moveWishlistToCart(snapshot, productId)),
+    clear: () => update({ ...snapshot, lines: [] }),
   };
 }

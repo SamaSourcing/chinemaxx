@@ -1,16 +1,18 @@
 "use client";
 
-import { asset } from "@/lib/asset";
 import Link from "next/link";
 import { useCart } from "@/lib/cart/store";
 import { getProductById } from "@/lib/catalogue";
 import { priceLines } from "@/lib/cart/cart";
 import { buildMessage, buildWhatsAppLink, formatUsd } from "@/lib/whatsapp/message";
+import { renderCartImage, shareCart } from "@/lib/share/cart-image";
 import { useEffect, useMemo, useState } from "react";
 
 // Liste (panier), favoris et prévisualisation du message WhatsApp.
 export function CartView() {
-  const { cart, setQty, remove, toggleWish, moveWishToCart } = useCart();
+  const { cart, setQty, remove, toggleWish, moveWishToCart, clear } = useCart();
+  const [sent, setSent] = useState<"image" | "lien" | "copie" | null>(null);
+  const [busy, setBusy] = useState(false);
   const [showPreview, setShowPreview] = useState(false);
 
   const [origin, setOrigin] = useState("");
@@ -27,9 +29,7 @@ export function CartView() {
   const estimatedPrices = priced.lines.some((l) => getProductById(l.productId)?.priceIsEstimate);
   const message = useMemo(
     () =>
-      buildMessage(priced.lines, priced.totalUsd, (id) => `${origin}${asset("/images/products/" + id + ".jpg")}`, {
-        estimatedPrices,
-      }),
+      buildMessage(priced.lines, priced.totalUsd, { origin, estimatedPrices }),
     [priced, origin, estimatedPrices],
   );
   const waLink = buildWhatsAppLink(message);
@@ -185,15 +185,77 @@ export function CartView() {
             </pre>
           )}
 
-          <a
-            href={priced.lines.length === 0 ? undefined : waLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-disabled={priced.lines.length === 0}
-            className={`btn btn-wa mt-3 w-full ${priced.lines.length === 0 ? "pointer-events-none opacity-50" : ""}`}
+          <button
+            type="button"
+            disabled={priced.lines.length === 0 || busy}
+            onClick={async () => {
+              setBusy(true);
+              try {
+                const blob = await renderCartImage({
+                  lines: priced.lines,
+                  totalUsd: priced.totalUsd,
+                  label: "ChineMaxx",
+                  thumbUrl: priced.lines[0] ? getProductById(priced.lines[0].productId)?.images[0] : undefined,
+                  estimatedPrices,
+                  siteLabel: `${origin}/chinemaxx/`,
+                });
+                const how = await shareCart({ text: message, link: waLink, image: blob });
+                setSent(how === "shared" ? "image" : "lien");
+                clear();
+              } finally {
+                setBusy(false);
+              }
+            }}
+            className={`btn btn-wa mt-3 w-full disabled:opacity-50 ${priced.lines.length === 0 ? "pointer-events-none opacity-50" : ""}`}
           >
-            Envoyer sur WhatsApp
-          </a>
+            {busy ? "Préparation…" : "Envoyer sur WhatsApp"}
+          </button>
+
+          <div className="mt-2 grid grid-cols-2 gap-2">
+            <button
+              type="button"
+              disabled={priced.lines.length === 0}
+              onClick={async () => {
+                const blob = await renderCartImage({
+                  lines: priced.lines,
+                  totalUsd: priced.totalUsd,
+                  label: "ChineMaxx",
+                  thumbUrl: priced.lines[0] ? getProductById(priced.lines[0].productId)?.images[0] : undefined,
+                  estimatedPrices,
+                  siteLabel: `${origin}/chinemaxx/`,
+                });
+                if (!blob) return;
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement("a");
+                a.href = url;
+                a.download = "chinemaxx-ma-liste.png";
+                a.click();
+                URL.revokeObjectURL(url);
+              }}
+              className="btn btn-outline w-full text-[12px] disabled:opacity-50"
+            >
+              Télécharger l&apos;image
+            </button>
+            <button
+              type="button"
+              disabled={priced.lines.length === 0}
+              onClick={async () => {
+                await navigator.clipboard?.writeText(message);
+                setSent("copie");
+              }}
+              className="btn btn-outline w-full text-[12px] disabled:opacity-50"
+            >
+              Copier le message
+            </button>
+          </div>
+
+          {sent && (
+            <p className="mt-3 border border-cm-line bg-[#f5f5f5] px-3 py-2 text-[12px] leading-relaxed text-cm-ink">
+              {sent === "image" && "Message et visuel transmis à WhatsApp. Votre liste a été vidée."}
+              {sent === "lien" && "Message et reflet de votre liste transmis à WhatsApp. Votre liste a été vidée."}
+              {sent === "copie" && "Message copié : collez-le dans WhatsApp."}
+            </p>
+          )}
           <p className="mt-3 text-[12px] leading-relaxed text-cm-ink-muted">
             Aucun paiement en ligne. Un membre de notre équipe prend le relais sur WhatsApp.
           </p>
