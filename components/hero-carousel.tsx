@@ -21,6 +21,7 @@ export function HeroCarousel({ slides }: { slides: Product[] }) {
 
   if (slides.length === 0) return null;
   const slide = slides[index];
+  const go = (n: number) => setIndex((n + slides.length) % slides.length);
 
   return (
     <section
@@ -42,17 +43,26 @@ export function HeroCarousel({ slides }: { slides: Product[] }) {
           className="flex flex-col gap-4"
         >
           <p className="text-xs font-semibold uppercase tracking-widest text-cm-accent">{slide.category}</p>
+          <p className="text-sm text-cm-ink-muted">Fabriqué en Chine</p>
           <h2 className="font-display text-3xl font-bold leading-tight">{slide.name}</h2>
           <p className="text-xl font-semibold text-cm-ink">
             {formatUsd(slide.priceUsd)}
             {slide.priceIsEstimate && <span className="ml-2 text-xs font-normal text-cm-ink-muted">estimation</span>}
           </p>
-          <Link
-            href={`/produit/${slide.id}/`}
-            className="inline-flex min-h-12 w-fit items-center rounded-xl bg-cm-accent px-6 font-semibold text-white hover:bg-cm-accent-hover"
-          >
-            Voir le produit
-          </Link>
+          <div className="flex flex-col gap-3 sm:flex-row">
+            <Link
+              href={`/produit/${slide.id}/`}
+              className="inline-flex min-h-12 items-center justify-center rounded-xl bg-cm-accent px-6 font-semibold text-white hover:bg-cm-accent-hover"
+            >
+              Voir le produit
+            </Link>
+            <Link
+              href="/catalogue/"
+              className="inline-flex min-h-12 items-center justify-center rounded-xl border border-cm-line px-6 font-medium"
+            >
+              Tout le catalogue
+            </Link>
+          </div>
         </motion.div>
       </AnimatePresence>
 
@@ -71,6 +81,23 @@ export function HeroCarousel({ slides }: { slides: Product[] }) {
           />
         </AnimatePresence>
       </div>
+
+      <button
+        type="button"
+        onClick={() => go(index - 1)}
+        aria-label="Référence précédente"
+        className="absolute left-2 top-1/2 flex size-11 -translate-y-1/2 items-center justify-center rounded-full border border-cm-line bg-cm-surface/90 shadow-sm hover:border-cm-accent"
+      >
+        ‹
+      </button>
+      <button
+        type="button"
+        onClick={() => go(index + 1)}
+        aria-label="Référence suivante"
+        className="absolute right-2 top-1/2 flex size-11 -translate-y-1/2 items-center justify-center rounded-full border border-cm-line bg-cm-surface/90 shadow-sm hover:border-cm-accent"
+      >
+        ›
+      </button>
 
       <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 gap-2 md:left-auto md:right-6 md:translate-x-0" role="tablist" aria-label="Choisir une référence">
         {slides.map((s, i) => (

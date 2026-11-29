@@ -17,7 +17,7 @@ export default function HomePage() {
       )}
 
       <section className="mx-auto grid max-w-6xl gap-6 px-4 py-16 md:py-24">
-        <p className="text-sm font-semibold uppercase tracking-widest text-cm-accent">Fabriqué en Chine · Sélection vérifiée</p>
+        <p className="text-sm font-semibold uppercase tracking-widest text-cm-accent">Fabriqué en Chine · Sélection</p>
         <h1 className="font-display max-w-3xl text-4xl font-bold leading-tight md:text-6xl">
           Composez votre liste, recevez votre devis sur WhatsApp.
         </h1>
