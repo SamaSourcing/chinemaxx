@@ -61,7 +61,7 @@ export function CatalogueBrowser({ products, categories, initialCategory }: Prop
     <>
       <div className="sticky top-[116px] z-20 border-b border-cm-line bg-white/95 backdrop-blur">
         <div className="container-cm py-3">
-          <div className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1">
+          <div className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 md:mx-0 md:flex-wrap md:overflow-visible md:px-0">
             <button
               type="button"
               onClick={() => select("all")}
