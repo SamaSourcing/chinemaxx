@@ -70,20 +70,20 @@ export function SiteHero() {
           />
         ))}
       </div>
-      <div className="absolute inset-0 bg-gradient-to-r from-black/92 via-black/65 to-black/10" />
-      <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-black/55 to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-r from-black/88 via-black/55 to-black/5" />
+      <div className="absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-black/60 to-transparent" />
 
-      <div className="container-cm relative flex min-h-[520px] flex-col justify-center py-12 md:min-h-[560px] md:py-20">
+      <div className="container-cm relative flex min-h-[480px] flex-col justify-center py-12 md:min-h-[540px] md:py-20">
         <p className="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.2em] text-white/85">
           <span aria-hidden className="h-[3px] w-8 bg-cm-accent" />
           Import direct · Chine
         </p>
 
-        <h1 className="mt-4 max-w-3xl text-[34px] leading-[1.05] text-white md:mt-5 md:text-[50px] md:leading-[1.08] lg:text-[58px]">
-          Le matériel qu&apos;il vous faut, au prix de la source.
+        <h1 className="mt-4 max-w-2xl text-[30px] leading-[1.12] text-white md:mt-5 md:text-[42px] md:leading-[1.1] lg:text-[48px]">
+          Tracteurs, engins et camions de Chine.
         </h1>
 
-        <p className="mt-5 max-w-xl text-base leading-relaxed text-white/75 md:text-lg">
+        <p className="mt-4 max-w-lg text-[15px] leading-relaxed text-white/75 md:mt-5 md:text-[17px]">
           Tracteurs, engins de chantier, camions, groupes électrogènes et pièces : nous sélectionnons chez les
           fabricants chinois et chiffrons votre liste sous 24 h.
         </p>
@@ -100,11 +100,11 @@ export function SiteHero() {
         <dl className="mt-8 grid grid-cols-2 gap-x-6 gap-y-5 border-t border-white/15 pt-6 text-white md:mt-10 md:flex md:flex-wrap md:gap-x-10 md:gap-y-4">
           <div>
             <dt className="text-[11px] uppercase tracking-[0.14em] text-white/55">Gammes</dt>
-            <dd className="mt-1 text-xl font-bold">5 familles</dd>
+            <dd className="mt-1 text-xl font-bold">8 familles</dd>
           </div>
           <div>
             <dt className="text-[11px] uppercase tracking-[0.14em] text-white/55">Références</dt>
-            <dd className="mt-1 text-xl font-bold">130+</dd>
+            <dd className="mt-1 text-xl font-bold">121</dd>
           </div>
           <div>
             <dt className="text-[11px] uppercase tracking-[0.14em] text-white/55">Devis</dt>

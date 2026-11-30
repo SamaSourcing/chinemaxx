@@ -69,6 +69,9 @@ export default async function ProductPage({ params }: Props) {
           <p className="eyebrow">{subcategoryLabel(product.subcategory, product.category)}</p>
           <h1 className="mt-3 text-3xl leading-tight md:text-[38px]">{product.name}</h1>
 
+          {/* Sur téléphone, la description vient juste sous le titre ; sur ordinateur, elle reste en accordéon. */}
+          <p className="mt-3 text-[14px] leading-relaxed text-cm-ink-muted md:hidden">{product.description}</p>
+
           <div className="mt-6 border border-cm-line bg-[#f5f5f5] p-5">
             <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-cm-ink-muted">
               {product.priceIsEstimate ? "Prix indicatif" : "Prix"}
@@ -117,7 +120,7 @@ export default async function ProductPage({ params }: Props) {
           </ul>
 
           <div className="mt-7 border-t border-cm-line">
-            <details open className="group border-b border-cm-line py-4">
+            <details open className="group hidden border-b border-cm-line py-4 md:block">
               <summary className="flex cursor-pointer list-none items-center justify-between text-[14px] font-bold text-cm-ink">
                 Description
                 <span aria-hidden className="text-cm-ink-muted transition-transform group-open:rotate-45">+</span>

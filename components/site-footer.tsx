@@ -55,7 +55,7 @@ export function SiteFooter() {
           </h2>
           <ul className="mt-4 space-y-2.5 text-[13px]">
             <li><Link href="/#approche" className="transition-colors hover:text-cm-accent">Notre approche</Link></li>
-            <li><Link href="/#gammes" className="transition-colors hover:text-cm-accent">Nos gammes</Link></li>
+            <li><Link href="/nos-gammes/" className="transition-colors hover:text-cm-accent">Nos gammes</Link></li>
             <li><Link href="/panier/" className="transition-colors hover:text-cm-accent">Demander un devis</Link></li>
             <li><Link href="/#contact" className="transition-colors hover:text-cm-accent">Livraison &amp; délais</Link></li>
           </ul>

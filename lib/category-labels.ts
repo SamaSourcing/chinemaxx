@@ -74,3 +74,20 @@ export const categoryTile = (category: string) => {
   const tile = CATEGORY_TILES[category];
   return tile ? asset(tile) : undefined;
 };
+
+// Accroche courte par famille (page « Nos gammes »).
+export const CATEGORY_INTRO: Record<string, string> = {
+  "Agricultural Machinery":
+    "Tracteurs de 20 à 100 ch, motoculteurs, charrues, semoirs, moissonneuses et matériel de récolte.",
+  "Construction Machinery":
+    "Chargeuses, pelles hydrauliques, compacteurs et matériel de terrassement pour chantiers et carrières.",
+  "Brick Machine Series":
+    "Presses à blocs et machines à briques, du manuel au semi-automatique, avec moules et accessoires.",
+  "Trucks & Accessories":
+    "Camions HOWO, bennes, citernes, porteurs, remorques et pièces de châssis.",
+  "Elevator / Lifting Series": "Chariots élévateurs, monte-charges, nacelles et échafaudages suspendus.",
+  "Motorcycles & Tricycles": "Motos utilitaires, tricycles motorisés et véhicules électriques de charge.",
+  "Generators & Transformers": "Groupes électrogènes diesel, pompes et transformateurs de distribution.",
+  "Other Products":
+    "Concasseurs, foreuses, malaxeurs à béton, matériel de traitement d'eau et équipements divers.",
+};

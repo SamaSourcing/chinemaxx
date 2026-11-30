@@ -11,7 +11,7 @@ import { buildWhatsAppLink } from "@/lib/whatsapp/message";
 const links = [
   { href: "/", label: "Accueil" },
   { href: "/catalogue/", label: "Catalogue" },
-  { href: "/#gammes", label: "Nos gammes" },
+  { href: "/nos-gammes/", label: "Nos gammes" },
   { href: "/#approche", label: "Notre approche" },
   { href: "/#contact", label: "Contact" },
 ];
@@ -68,19 +68,59 @@ export function SiteHeader() {
       </div>
 
       <div className="border-b border-cm-line bg-white">
-        <div className="container-cm flex h-[76px] items-center justify-between gap-6">
-          <Link href="/" aria-label="ChineMaxx, retour à l'accueil" className="shrink-0">
+        <div className="container-cm relative flex h-[76px] items-center justify-between gap-3">
+          {/* Téléphone : menu à gauche, logo au centre, panier à droite */}
+          <button
+            type="button"
+            onClick={() => setOpen((v) => !v)}
+            aria-expanded={open}
+            aria-controls="menu-mobile"
+            aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
+            className="grid size-11 place-items-center text-cm-ink lg:hidden"
+          >
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
+              {open ? (
+                <>
+                  <path d="M6 6l12 12" />
+                  <path d="M18 6L6 18" />
+                </>
+              ) : (
+                <>
+                  <path d="M4 7h16" />
+                  <path d="M4 12h16" />
+                  <path d="M4 17h16" />
+                </>
+              )}
+            </svg>
+          </button>
+
+          <Link href="/" aria-label="ChineMaxx, retour à l'accueil" className="hidden shrink-0 lg:block">
             <Image
               src={asset("/brand/chinemaxx-logo.png")}
               alt="ChineMaxx — Votre partenaire de confiance"
               width={900}
               height={263}
               priority
-              className="h-9 w-auto md:h-11"
+              className="h-11 w-auto"
             />
           </Link>
 
-          <nav aria-label="Principal" className="hidden items-center gap-1 lg:flex">
+          <Link
+            href="/"
+            aria-label="ChineMaxx, retour à l'accueil"
+            className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 lg:hidden"
+          >
+            <Image
+              src={asset("/brand/chinemaxx-logo.png")}
+              alt="ChineMaxx — Votre partenaire de confiance"
+              width={900}
+              height={263}
+              priority
+              className="h-8 w-auto sm:h-9"
+            />
+          </Link>
+
+          <nav aria-label="Principal" className="ml-auto hidden items-center gap-1 lg:flex">
             {links.map((link) => {
               const active = pathname === link.href;
               return (
@@ -99,7 +139,7 @@ export function SiteHeader() {
             })}
           </nav>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1 lg:gap-2">
             <Link
               href="/panier/"
               aria-current={cartActive ? "page" : undefined}
@@ -119,33 +159,9 @@ export function SiteHeader() {
               )}
             </Link>
 
-            <Link href="/panier/" className="btn btn-primary hidden md:inline-flex">
+            <Link href="/panier/" className="btn btn-primary hidden lg:inline-flex">
               Demander un devis
             </Link>
-
-            <button
-              type="button"
-              onClick={() => setOpen((v) => !v)}
-              aria-expanded={open}
-              aria-controls="menu-mobile"
-              aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
-              className="grid size-11 place-items-center text-cm-ink lg:hidden"
-            >
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
-                {open ? (
-                  <>
-                    <path d="M6 6l12 12" />
-                    <path d="M18 6L6 18" />
-                  </>
-                ) : (
-                  <>
-                    <path d="M4 7h16" />
-                    <path d="M4 12h16" />
-                    <path d="M4 17h16" />
-                  </>
-                )}
-              </svg>
-            </button>
           </div>
         </div>
       </div>

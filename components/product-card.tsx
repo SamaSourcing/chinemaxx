@@ -40,8 +40,10 @@ export function ProductCard({ product }: { product: Product }) {
           {product.name}
         </h3>
         <div className="mt-auto flex items-end justify-between gap-2 pt-2">
-          <p className="text-[17px] font-bold text-cm-ink">{formatUsd(product.priceUsd)}</p>
-          <span className="text-[10px] font-bold uppercase tracking-wide text-cm-ink-muted group-hover:text-cm-accent">
+          <p className="whitespace-nowrap text-[15px] font-bold tabular-nums text-cm-ink sm:text-[17px]">
+            {formatUsd(product.priceUsd)}
+          </p>
+          <span className="shrink-0 text-[10px] font-bold uppercase tracking-wide text-cm-ink-muted group-hover:text-cm-accent">
             Voir →
           </span>
         </div>

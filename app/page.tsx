@@ -43,7 +43,7 @@ export default function HomePage() {
               />
             </div>
             <div className="absolute -bottom-6 right-4 hidden bg-cm-dark px-6 py-5 text-white sm:block">
-              <p className="text-[26px] font-bold leading-none">130+</p>
+              <p className="text-[26px] font-bold leading-none">121</p>
               <p className="mt-1 text-[11px] uppercase tracking-[0.14em] text-white/60">Références au catalogue</p>
             </div>
           </div>
