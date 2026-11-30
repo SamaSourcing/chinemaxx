@@ -80,3 +80,22 @@ NEXT_PUBLIC_API_URL=http://localhost:4000 npm run dev
 ```
 
 L'espace `/admin/` est alors pleinement fonctionnel sur http://localhost:3000/admin/.
+
+## Importer le fichier Excel du catalogue
+
+Le fichier de travail est `docs/ChineMaxx_catalogue_a_completer.xlsx` (onglet « Produits »).
+Sama y met à jour les prix, les noms, les descriptions, les photos et ajoute de nouvelles références.
+
+```bash
+cd server
+npm run import -- ../docs/ChineMaxx_catalogue_a_completer.xlsx --dry   # simulation
+npm run import -- ../docs/ChineMaxx_catalogue_a_completer.xlsx         # écriture
+```
+
+Règles d'import :
+
+- une ligne avec une référence et un nom est créée ou mise à jour, le reste est ignoré ;
+- la famille et la sous-famille sont lues en français et converties en identifiants : un nouveau produit se range automatiquement dans la bonne catégorie ;
+- une famille inconnue est créée à la volée ;
+- un prix non numérique est mis à 0 et signalé dans le rapport ;
+- un journal daté est écrit dans `server/data/import-AAAA-MM-JJ.log`.
